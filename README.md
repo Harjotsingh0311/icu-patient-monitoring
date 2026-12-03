@@ -1,419 +1,159 @@
-# ICU Multimodal Patient Monitoring System
+# FACE + EYE ICU Monitoring Research Project
 
-Real-time multimodal patient monitoring system for ICU and clinical research environments.
+FACE + EYE combines the existing Python computer-vision research pipeline with a React clinical workspace. The Python algorithms and gaze model run on the local camera computer; the hosted web application provides authenticated patient, session, live-monitoring, and history views.
 
-The system combines:
+> Research and software-engineering prototype. It is not a diagnostic system, is not validated for clinical use, and must not replace clinical judgment.
 
-* Facial Action Unit (AU) analysis
-* Clinical distress indices
-* Head pose estimation
-* Motion analysis
-* Eye gaze estimation (L2CS-Net)
-* Fixation and saccade analysis
-* Eye-contact estimation
-* PERCLOS-based vigilance monitoring
-* Temporal episode detection
-
-into a unified fusion pipeline capable of generating clinically relevant behavioral and distress indicators from a single RGB camera.
-
----
-
-# System Architecture
+## Architecture
 
 ```text
-Video Input
-     │
-     ▼
-MediaPipe Face Mesh
-     │
- ┌───┴───────────┐
- │               │
- ▼               ▼
-Face Pipeline   Eye Pipeline
- │               │
- ▼               ▼
-Clinical      Gaze Features
-Features
- │               │
- └──────┬────────┘
-        ▼
-  Fusion Layer
-        ▼
- Clinical Log
-        ▼
- CSV / JSONL Output
+Local camera
+  └─ main.py: existing face/eye pipeline, including L2CS-Net and research logger
+       └─ local FastAPI at 127.0.0.1:8000
+            └─ local Node CV bridge (HTTPS, CV_SERVICE_TOKEN, active-session lease)
+                 └─ Render Express API ─ MongoDB Atlas
+
+Doctor/nurse browser ─ Vercel React + Vite dashboard ─ HTTPS ─ Render Express API
 ```
 
----
+FastAPI remains loopback-only and is not exposed to the internet. The bridge relays actual frames and telemetry only while it has a valid session lease. Video is held in API memory for live viewing; validated telemetry and session history are stored in MongoDB. The local research CSV/JSONL records remain on the camera computer and are protected by the guarded pipeline launcher, which verifies backups and gives each run a unique output directory.
 
-# Project Structure
+## Technology
 
-```text
-facial_distress_v2/
-│
-├── main.py
-├── requirements.txt
-│
-├── action_units/
-│   └── au_estimator.py
-│
-├── baseline/
-│   └── baseline_manager.py
-│
-├── clinical_metrics/
-│   └── indices.py
-│
-├── confidence/
-│   └── confidence_estimator.py
-│
-├── config/
-│   └── settings.py
-│
-├── core/
-│   ├── head_pose.py
-│   └── motion.py
-│
-├── episodes/
-│   └── episode_detector.py
-│
-├── eye/
-│   ├── gaze_estimator.py
-│   └── gaze_tracker.py
-│
-├── l2cs/
-│   ├── model.py
-│   ├── pipeline.py
-│   ├── results.py
-│   └── utils.py
-│
-├── landmarks/
-│   ├── landmark_extractor.py
-│   └── landmark_groups.py
-│
-├── logging_system/
-│   └── distress_logger.py
-│
-├── models/
-│   └── L2CSNet_gaze360.pkl
-│
-├── temporal/
-│   └── feature_buffer.py
-│
-├── tracking/
-│   └── patient_tracker.py
-│
-├── visualization/
-│   └── overlay.py
-│
-└── outputs/
-```
+- Python, OpenCV, MediaPipe, L2CS-Net, PyTorch/ONNX Runtime, FastAPI and Uvicorn.
+- Node.js 22–24, npm, Express 5 and Mongoose.
+- React 19, Vite 6, React Router and Recharts.
+- MongoDB Atlas for accounts, patients, sessions, events and persisted telemetry.
+- Vercel for the web frontend and Render for the Express API.
 
----
+## Production services
 
-# Features
+- Frontend: <https://icu-patient-monitoring-gamma.vercel.app>
+- Backend API: <https://icu-patient-monitoring.onrender.com>
+- Health endpoint: <https://icu-patient-monitoring.onrender.com/api/v1/health>
 
-## Facial Analysis
+The health endpoint reports API availability only. It does not establish that the local camera, Python pipeline, FastAPI service, bridge, or an active patient session is ready.
 
-### Action Units
+## Installation
 
-The system estimates:
+Use Windows PowerShell 5.1 or PowerShell 7 on the camera computer. Install Node.js 22–24, npm, Anaconda/Conda, and the camera driver. The startup script expects the `gaze` Conda environment at `%USERPROFILE%\anaconda3\envs\gaze\python.exe`.
 
-* AU4 – Brow Lowerer
-* AU5 – Upper Lid Raiser
-* AU6 – Cheek Raiser
-* AU7 – Lid Tightener
-* AU9 – Nose Wrinkler
-* AU10 – Upper Lip Raiser
-* AU12 – Lip Corner Puller
-* AU15 – Lip Corner Depressor
-* AU17 – Chin Raiser
-* AU20 – Lip Stretcher
-* AU23 – Lip Tightener
-* AU24 – Lip Pressor
-* AU25 – Lips Part
-* AU26 – Jaw Drop
-* AU43 – Eye Closure
+Create the Python environment and install the pinned Windows dependencies:
 
----
-
-### Clinical Indices
-
-Computed continuously:
-
-* Pain Index
-* Fear Index
-* Fatigue Index
-* Agitation Index
-* Tension Index
-* Respiratory Distress Index
-* Global Distress Score
-
----
-
-### Head Pose
-
-* Head Yaw
-* Head Pitch
-* Head Roll
-* Pose Deviation
-
----
-
-### Motion Features
-
-* Motion Energy
-* Facial Asymmetry
-* Temporal Variability
-
----
-
-## Eye Analysis
-
-The eye pipeline uses L2CS-Net gaze estimation integrated into the facial pipeline.
-
-### Gaze Features
-
-* Gaze Yaw
-* Gaze Pitch
-* Gaze Variance
-
-### Eye Behavior Features
-
-* Fixation Duration
-* Recent Saccades
-* Mean Gaze Speed
-* Maximum Gaze Speed
-* Eye Contact Ratio
-
-### Vigilance Features
-
-* Blink Detection
-* Eye Closure Detection
-* PERCLOS
-
-### Behavioral States
-
-The system automatically classifies:
-
-* Alert
-* Eye Closed
-* Fixation
-* Scanning
-* Drowsy
-
----
-
-## Temporal Analysis
-
-The temporal engine maintains rolling windows and computes:
-
-* Exponential Moving Averages
-* Variance Metrics
-* Peak Detection
-* Episode Detection
-
-Detected episodes include:
-
-* Pain
-* Agitation
-* Fatigue
-* Fear
-* Eye Closure
-
----
-
-# Installation
-
-## 1. Clone the Repository
-
-```bash
-git clone <repository-url>
-cd <your folder>
-```
-
----
-
-## 2. Create a Python Environment (Recommended)
-
-```bash
+```powershell
 conda create -n gaze python=3.10
 conda activate gaze
+python -m pip install -r requirements/windows.txt
 ```
 
-Alternatively, you may use a standard Python virtual environment.
+Install the locked web dependencies:
 
----
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module\web-backend'
+npm ci
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+notepad .env
 
-## 3. Install Python Dependencies
-
-```bash
-pip install -r requirements.txt
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module\web-frontend'
+npm ci
 ```
 
----
+Configure only the required local backend values in the ignored `web-backend/.env`; never commit it. The Node package manifests and lockfiles specify JavaScript dependencies. The guarded launcher checks required model artifacts under `models/` and will abort if any are missing. GPU/CUDA/TensorRT availability depends on the computer and installed drivers; the exact inference performance is hardware-dependent.
 
-## 4. Install L2CS-Net
+## Localhost mode
 
-This project uses a locally bundled copy of **L2CS-Net** for appearance-based gaze estimation.
+The existing default startup mode runs Express, FastAPI, Vite, the guarded Python pipeline, and the local bridge. Configure local API/database values in `web-backend/.env`, then run:
 
-Install the package in editable mode from the repository root:
-
-```bash
-pip install -e ./L2CS-Net
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module'
+.\start-face-eye.ps1
 ```
 
-or
+For infrastructure-only startup without opening a browser:
 
-```bash
-cd L2CS-Net
-pip install -e .
-cd ..
+```powershell
+.\start-face-eye.ps1 -NoBrowser
 ```
 
-This makes the `l2cs` package available to the main pipeline while allowing local modifications without reinstalling.
+## Cloud dashboard with local camera processing
 
----
+In cloud mode, Vercel and Render remain hosted while FastAPI, the Python pipeline, and the CV bridge run locally. The bridge uses HTTPS to reach the deployed Render API; FastAPI is still bound only to loopback. No patient monitoring session is created automatically.
 
-## 5. Download the L2CS Pretrained Model
+Create the ignored local bridge configuration once:
 
-Download the pretrained **Gaze360** weights (`L2CSNet_gaze360.pkl`) and place them inside:
-
-```text
-models/
-└── L2CSNet_gaze360.pkl
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module'
+Copy-Item .\web-backend\.env.cloud.example .\web-backend\.env.cloud
+notepad .\web-backend\.env.cloud
 ```
 
-Update the model path in the project configuration if the weights are stored in a different location.
+Set `FACE_EYE_API_BASE` to `https://icu-patient-monitoring.onrender.com`, paste the same `CV_SERVICE_TOKEN` configured in Render, and set `FACE_EYE_CV_SOURCE_ID` to the source ID used when starting a session in the dashboard. Keep this token only in the local ignored file and in Render's protected environment settings. Do not put secrets in `VITE_` variables or browser code.
 
----
+Start and stop cloud mode:
 
-## 6. Verify Installation
-
-The following command should execute without import errors:
-
-```bash
-python main.py
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module'
+.\start-face-eye.ps1 -Mode Cloud
 ```
 
-If successful, the application will initialize:
-
-* MediaPipe Face Mesh
-* L2CS-Net Gaze Estimator
-* Clinical Feature Extraction
-* Behavioral Analysis
-* Temporal Episode Detection
-
-and begin real-time monitoring from the default camera.
-
----
-
-### System Requirements
-
-* Python 3.10+
-* Windows/Linux
-* CUDA-capable GPU (optional, recommended for higher FPS)
-* Webcam or RGB Camera
-
----
-
-
-# Output
-
-## CSV Log
-
-```text
-outputs/distress_log.csv
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module'
+.\stop-face-eye.ps1
 ```
 
-Contains:
+The startup script waits for Render's API health endpoint, starts local FastAPI, runs `scripts/start_preserved_pipeline.py`, reads that invocation's exact run-specific lease path, and starts the bridge with that path. It writes service logs under `.work/face-eye-startup/logs`. In the hosted dashboard, sign in and create/end sessions as needed. Stopping local services does not end a MongoDB monitoring session; use the dashboard's End session action.
 
-### Facial Features
+## Configuration variables
 
-* AU Intensities
-* Clinical Indices
-* Confidence Scores
-* Episode Flags
+Values are deliberately omitted here. Keep secrets in Render's protected environment settings or ignored local dotenv files.
 
-### Eye Features
+| Scope | Variable names | Purpose |
+| --- | --- | --- |
+| Render API | `NODE_ENV`, `HOST`, `PORT`, `TRUST_PROXY_HOPS`, `CORS_ORIGINS` | Runtime, listener and allowed browser origins. |
+| Render API secrets | `MONGODB_URI`, `JWT_SECRET`, `CV_SERVICE_TOKEN` | Atlas connection, user authentication and local bridge authentication. |
+| Vercel frontend | `VITE_API_BASE_URL` | Public HTTPS API origin used by browser requests; never a secret. |
+| Local CV bridge | `FACE_EYE_API_BASE`, `CV_SERVICE_TOKEN`, `FACE_EYE_CV_SOURCE_ID` | Hosted API target, shared bridge token and session source match. |
+| Local CV bridge | `LEGACY_FASTAPI_FEATURES_URL`, `LEGACY_FASTAPI_VIDEO_URL` | Loopback FastAPI feature and JPEG sources. |
+| Local CV bridge | `FACE_EYE_MAX_HZ`, `FACE_EYE_FORWARDER_POLL_MS`, `FACE_EYE_VIDEO_POLL_MS`, `LIVE_FRESHNESS_SECONDS` | Forwarding and freshness settings. |
+| Local runtime | `FACE_EYE_SESSION_CONFIG_FILE` | Run-specific lease file supplied automatically to the bridge. |
+| API tuning | `TELEMETRY_HISTORY_INTERVAL_MS`, `SESSION_OFFLINE_AFTER_SECONDS` | Persisted telemetry sampling and session offline behavior. |
 
-* gaze_yaw
-* gaze_pitch
-* gaze_variance
-* fixation_duration
-* recent_saccades
-* mean_gaze_speed
-* max_gaze_speed
-* eye_contact_ratio
-* behavior_state
+The local API's `web-backend/.env` additionally uses `MONGODB_URI`, `JWT_SECRET`, and `CV_SERVICE_TOKEN` when running localhost mode. The cloud bridge reads `.env.cloud`; it does not need local MongoDB credentials.
 
----
+## Research data and Git hygiene
 
-## JSONL Log
+Research datasets, local CSV/JSONL logs, run folders, backups, credentials, environment files, dependency folders and build outputs are local artifacts and must not be added to deployment commits. The model weights required by the local pipeline are kept separately under `models/`; do not commit extra checkpoints, camera captures, or generated model outputs. Existing history may already contain data artifacts; see the current Git synchronization review before changing shared branches. History has not been rewritten.
 
-```text
-outputs/distress_log.jsonl
+Do not run `main.py` directly over existing `outputs/` records. Use the guarded launcher via `start-face-eye.ps1`, which verifies backups and writes new run output under `research_runs/`. The shutdown script only stops processes started by the launcher and does not terminate a database session.
+
+## Verification
+
+Backend tests:
+
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module\web-backend'
+npm test
 ```
 
-Stores structured snapshots of:
+Frontend production build:
 
-* AU values
-* Clinical metrics
-* Confidence metrics
-* Active episodes
-* Completed episodes
-
----
-
-# Current Fusion Schema
-
-The final fusion model currently combines:
-
-```text
-Facial Features
-+
-Clinical Features
-+
-Head Pose Features
-+
-Eye Gaze Features
-+
-Behavioral Features
-+
-Temporal Episode Features
+```powershell
+Set-Location -LiteralPath 'C:\ICU monitoring\Face + Eye Module\web-frontend'
+npm run build
 ```
 
-into a single multimodal representation.
+The guarded launcher tests are under `scripts/test_start_preserved_pipeline.py`. A successful build or API health response alone does not verify an end-to-end camera-to-dashboard session. Use `MANUAL_TESTING.md` for local/cloud regression checks.
 
----
+## Limitations
 
-# Research Applications
+- The project is a research prototype and has not been validated or certified for clinical use.
+- Camera processing must remain running on the local camera computer for live data. The computer needs reliable power, camera access, and outbound HTTPS connectivity.
+- The bridge requires the same active CV source ID and service token configured by the hosted backend. Missing/expired leases pause forwarding.
+- There is no separate camera heartbeat or guaranteed FPS measure; stale/unknown states must be treated honestly.
+- The legacy FastAPI feature endpoint retains only the latest in-memory payload, so a short-lived feature transition may not be recoverable if polling misses it.
+- GPU acceleration and model runtime depend on the installed hardware and compatible drivers.
+- Deployment provider plans and availability can change; confirm current limits before research sessions.
 
-* ICU Patient Monitoring
-* Non-Verbal Pain Assessment
-* Sedation Monitoring
-* Fatigue Detection
-* Vigilance Monitoring
-* Human Behavior Analysis
-* Clinical Decision Support
+## Earlier documentation
 
----
-
-# Future Work
-
-Planned extensions:
-
-* Audio Distress Analysis
-* Multimodal Fusion Model Training
-* XGBoost-Based Patient State Classification
-* Temporal Transformer Models
-* 3D Stereo Vision Integration
-* Bed Fall Risk Detection
-* Web Dashboard
-* Mobile Application
-* Jetson Deployment
-
----
-
-# License
-
-Research and educational use.
+Both former case-distinct README versions are preserved in [Historical project documentation](docs/legacy-readmes.md). This README is the current setup guide.

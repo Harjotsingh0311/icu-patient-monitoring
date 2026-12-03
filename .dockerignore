@@ -6,7 +6,31 @@ __pycache__/
 
 # Git
 .git/
+**/.git/
 .gitignore
+.gitmodules
+.github/
+.agents/
+.codex/
+.aws/
+
+# Credentials and local configuration (templates are not needed in the image)
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+**/*.pem
+*.key
+**/*.key
+*.p12
+**/*.p12
+*.pfx
+**/*.pfx
+id_rsa*
+id_ed25519*
+credentials*
+**/credentials*
 
 # IDE
 .vscode/
@@ -16,6 +40,10 @@ __pycache__/
 venv/
 .venv/
 env/
+**/node_modules/
+node_modules/
+**/__pycache__/
+**/*.py[cod]
 
 # Conda
 conda-meta/
@@ -23,18 +51,35 @@ conda-meta/
 # Build artifacts
 build/
 dist/
+**/dist/
+.work/
+.vercel/
+coverage/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
 *.egg-info/
 
 # Logs
 *.log
+**/*.log
 
 # Runtime outputs
 outputs/
+research_log_backups/
+research_runs/
+backups/
+**/backups/
 *.csv
+**/*.csv
 *.jsonl
+**/*.jsonl
+*.bak
+*.backup
 
 # Research / training (not needed for deployment)
 dataset/
+**/dataset/
 experiments/
 training/
 xai/

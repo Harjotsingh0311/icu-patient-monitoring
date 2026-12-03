@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "Face + Eye overview" },
+    { "path": "/login", "title": "Account sign in" },
+    { "path": "/monitoring", "title": "Live monitoring" },
+    { "path": "/patients", "title": "Patient records" },
+    { "path": "/history", "title": "History and reports" },
+    { "path": "/admin/users", "title": "User management" }
+  ]
+}

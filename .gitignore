@@ -3,3 +3,23 @@ __pycache__/
 venv/
 .venv/
 env/
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Ignore local dotenv secrets while retaining safe templates.
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local task build and validation artifacts
+.work/
+outputs/active_patient.json
+research_log_backups/
+research_runs/
+dataset/**/*.csv
+outputs/*.csv
+outputs/*.jsonl
+test.JPG

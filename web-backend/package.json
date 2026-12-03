@@ -1,0 +1,31 @@
+{
+  "name": "face-eye-web-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "db:indexes": "node src/scripts/createIndexes.js",
+    "db:remove-telemetry-ttl": "node src/scripts/removeTelemetryTtlIndex.js",
+    "user:bootstrap-admin": "node src/scripts/bootstrapAdmin.js",
+    "telemetry:forwarder": "node src/scripts/pollLocalFastApi.js",
+    "video:forwarder": "node src/scripts/pollLocalFastApiVideo.js",
+    "cv:bridge": "node src/scripts/runLocalBridge.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.4",
+    "zod": "^4.6.7"
+  }
+}

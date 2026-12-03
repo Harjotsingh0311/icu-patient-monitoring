@@ -42,6 +42,12 @@ class DistressLogger:
         self._flush_interval = cfg.flush_interval_frames
         self._frame_count = 0
         self.subject_id = subject_id
+        self._session_config_path = out_dir / "active_patient.json"
+        self._session_config_checked_at = 0.0
+        self._session_config_mtime_ns = None
+        self._session_config_seen = False
+        self._active_subject_expires_at = None
+        self._active_subject_cache = None
 
         self._csv_file = open(self._csv_path, "w", newline="", encoding="utf-8")
         self._csv_writer = csv.DictWriter(self._csv_file, fieldnames=_CSV_FIELDNAMES)
@@ -51,6 +57,60 @@ class DistressLogger:
 
         print(f"[Logger] CSV  -> {self._csv_path}")
         print(f"[Logger] JSONL -> {self._json_path}")
+
+    def _active_subject_id(self):
+        """Read a short-lived sidecar session lease without changing CV calculations."""
+        now_monotonic = time.monotonic()
+        if now_monotonic - self._session_config_checked_at < 0.25:
+            if self._active_subject_expires_at is not None and self._active_subject_expires_at <= time.time() * 1000:
+                self._active_subject_cache = None
+            return self._active_subject_cache
+        self._session_config_checked_at = now_monotonic
+
+        try:
+            stat = self._session_config_path.stat()
+        except FileNotFoundError:
+            self._session_config_mtime_ns = None
+            self._active_subject_cache = None
+            self._active_subject_expires_at = None
+            return self._active_subject_cache
+        except OSError:
+            self._active_subject_cache = None
+            self._active_subject_expires_at = None
+            return None
+
+        if stat.st_mtime_ns == self._session_config_mtime_ns:
+            if self._active_subject_expires_at is not None and self._active_subject_expires_at <= time.time() * 1000:
+                self._active_subject_cache = None
+            return self._active_subject_cache
+        self._session_config_mtime_ns = stat.st_mtime_ns
+        self._session_config_seen = True
+
+        try:
+            with self._session_config_path.open("r", encoding="utf-8") as config_file:
+                session_config = json.load(config_file)
+            patient_id = session_config.get("patient_id")
+            session_id = session_config.get("session_id")
+            expires_at = session_config.get("expires_at_unix_ms")
+            valid_patient_id = (
+                isinstance(patient_id, str)
+                and 1 <= len(patient_id) <= 32
+                and patient_id[0].isascii()
+                and patient_id[0].isalnum()
+                and all(character.isascii() and (character.isalnum() or character in "_-") for character in patient_id)
+            )
+            valid_session_id = isinstance(session_id, str) and len(session_id) == 24 and all(character in "0123456789abcdefABCDEF" for character in session_id)
+            valid_expiry = isinstance(expires_at, (int, float)) and expires_at > time.time() * 1000
+            if session_config.get("version") == 1 and session_config.get("active") is True and valid_patient_id and valid_session_id and valid_expiry:
+                self._active_subject_cache = patient_id.upper()
+                self._active_subject_expires_at = expires_at
+            else:
+                self._active_subject_cache = None
+                self._active_subject_expires_at = None
+        except (OSError, json.JSONDecodeError, AttributeError, TypeError):
+            self._active_subject_cache = None
+            self._active_subject_expires_at = None
+        return self._active_subject_cache
 
     def log_frame(
         self,
@@ -66,6 +126,7 @@ class DistressLogger:
         gaze_data: dict | None = None,
         behavior_state: str = "alert",
     ) -> None:
+        subject_id = self._active_subject_id()
         ts = time.time()
         self._frame_count += 1
 
@@ -73,7 +134,7 @@ class DistressLogger:
 
         row = {
             "timestamp":          round(ts, 4),
-            "subject_id": self.subject_id,
+            "subject_id": subject_id or "",
             "frame":              frame_idx,
             "global_distress":    round(ci.global_distress, 2),
             "face_confidence":    round(confidence.overall, 3),
@@ -117,7 +178,7 @@ class DistressLogger:
         }
 
         backend_payload = {
-                "patient_id": self.subject_id,
+                "patient_id": subject_id or "",
                 "timestamp_unix": ts,
 
                 "global_distress": ci.global_distress,
@@ -163,7 +224,8 @@ class DistressLogger:
                 "face_confidence": confidence.overall,
             }
 
-        send_to_backend(backend_payload)
+        if subject_id:
+            send_to_backend(backend_payload)
         self._csv_writer.writerow(row)
 
         if self._frame_count % self._flush_interval == 0:
