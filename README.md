@@ -1,4 +1,13 @@
-# FACE + EYE ICU Monitoring Research Project
+# FACE + EYE | ICU Monitoring Research Project
+
+[![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](web-frontend/package.json)
+[![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)](web-frontend/package.json)
+[![Node.js](https://img.shields.io/badge/Node.js-22%E2%80%9324-339933?logo=nodedotjs&logoColor=white)](web-backend/package.json)
+[![Python](https://img.shields.io/badge/Python-3.10-3776ab?logo=python&logoColor=white)](requirements/windows.txt)
+[![FastAPI](https://img.shields.io/badge/FastAPI-local-009688?logo=fastapi&logoColor=white)](backend/main.py)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47a248?logo=mongodb&logoColor=white)](web-backend/src/db.js)
+
+**Live application:** [Open the FACE + EYE dashboard](https://icu-patient-monitoring-gamma.vercel.app) · [API health](https://icu-patient-monitoring.onrender.com/api/v1/health)
 
 FACE + EYE combines the existing Python computer-vision research pipeline with a React clinical workspace. The Python algorithms and gaze model run on the local camera computer; the hosted web application provides authenticated patient, session, live-monitoring, and history views.
 
@@ -6,14 +15,18 @@ FACE + EYE combines the existing Python computer-vision research pipeline with a
 
 ## Architecture
 
-```text
-Local camera
-  └─ main.py: existing face/eye pipeline, including L2CS-Net and research logger
-       └─ local FastAPI at 127.0.0.1:8000
-            └─ local Node CV bridge (HTTPS, CV_SERVICE_TOKEN, active-session lease)
-                 └─ Render Express API ─ MongoDB Atlas
-
-Doctor/nurse browser ─ Vercel React + Vite dashboard ─ HTTPS ─ Render Express API
+```mermaid
+flowchart LR
+  subgraph Local[Camera computer]
+    Camera[RGB camera] --> Pipeline[Python CV pipeline<br/>OpenCV + L2CS-Net]
+    Pipeline --> FastAPI[FastAPI<br/>127.0.0.1:8000]
+    FastAPI --> Bridge[Node CV bridge<br/>lease + fresh data]
+  end
+  Bridge -->|HTTPS, CV service token| API[Express API<br/>Render]
+  Browser[Doctor / nurse browser] -->|HTTPS| Web[React + Vite<br/>Vercel]
+  Web -->|HTTPS, user JWT| API
+  API --> Atlas[(MongoDB Atlas)]
+  FastAPI -. legacy local UI .-> Legacy[frontend/]
 ```
 
 FastAPI remains loopback-only and is not exposed to the internet. The bridge relays actual frames and telemetry only while it has a valid session lease. Video is held in API memory for live viewing; validated telemetry and session history are stored in MongoDB. The local research CSV/JSONL records remain on the camera computer and are protected by the guarded pipeline launcher, which verifies backups and gives each run a unique output directory.
@@ -33,6 +46,39 @@ FastAPI remains loopback-only and is not exposed to the internet. The bridge rel
 - Health endpoint: <https://icu-patient-monitoring.onrender.com/api/v1/health>
 
 The health endpoint reports API availability only. It does not establish that the local camera, Python pipeline, FastAPI service, bridge, or an active patient session is ready.
+
+## Key features
+
+- Local facial and ocular processing with the existing L2CS-Net gaze model and research algorithms.
+- Role-controlled doctor, nurse, and administrator workspaces with patient assignment and session management.
+- Live video and telemetry forwarding from the local camera computer to the hosted API.
+- Session-scoped history, summaries, and event records using actual received telemetry.
+- Explicit stale, unavailable, and unknown states; no fabricated heartbeat or measurements.
+- Guarded local startup with verified research-log backups and unique per-run output paths.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `main.py`, `backend/`, `camera/`, `eye/`, `l2cs/`, `clinical_metrics/`, and related packages | Preserved local CV pipeline and loopback FastAPI service. |
+| `frontend/` | Legacy static UI served by the original FastAPI app. |
+| `web-frontend/` | Deployed React/Vite user interface. |
+| `web-backend/` | Express API, database models, tests, and local CV bridge. |
+| `scripts/`, `start-face-eye.ps1`, `stop-face-eye.ps1` | Guarded pipeline and local/cloud service automation. |
+| `requirements/`, `requirements.txt` | Target-specific dependency sets and legacy root package snapshot. |
+| `models/` | Required L2CS model artifacts for local inference. |
+| `docs/academic/` | Local-only SRS, proposal, and prototype-stage report; excluded because they contain student identifiers. |
+| `docs/archive/`, `docs/legacy-readmes.md` | Archived package inventory and prior README versions. |
+| `experiments/tools/` | Standalone ONNX comparison/export and model smoke utilities. |
+| `Dockerfile` | Legacy Python container recipe using `requirements/docker.txt`; it starts `main.py` directly and is not the deployed web stack or guarded Windows startup path. |
+
+The private `journals/` directory and local research datasets/logs remain on the owner's computer and are excluded from the current Git tree.
+
+Academic source and reports are kept in the local `docs/academic/` folder. The files contain student identifiers, so that folder is ignored and is not included in the public repository. No application screenshots are stored in the repository; the available reference images contain demo account details, so they are not published here.
+
+## Screenshots
+
+No safe application screenshot is included. The repository's image assets are homepage artwork rather than captured application screens, and the supplied reference captures include demo account details. This README uses an architecture diagram instead of presenting artwork as a product screenshot.
 
 ## Installation
 
@@ -153,6 +199,10 @@ The guarded launcher tests are under `scripts/test_start_preserved_pipeline.py`.
 - The legacy FastAPI feature endpoint retains only the latest in-memory payload, so a short-lived feature transition may not be recoverable if polling misses it.
 - GPU acceleration and model runtime depend on the installed hardware and compatible drivers.
 - Deployment provider plans and availability can change; confirm current limits before research sessions.
+
+## Team contributions
+
+This project brings together the original facial/ocular CV pipeline and L2CS-Net integration, the local FastAPI interface, the React/Express monitoring application, the cloud telemetry/video bridge, and the deployment and regression-test work. The original pipeline authorship and model attribution are retained in the source and historical academic material.
 
 ## Earlier documentation
 

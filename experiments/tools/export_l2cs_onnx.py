@@ -4,7 +4,7 @@ from pathlib import Path
 
 from l2cs.model import L2CS
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 
 MODEL_PATH = ROOT / "models" / "L2CSNet_gaze360.pkl"
 ONNX_PATH = ROOT / "models" / "L2CSNet_gaze360_trt.onnx"
