@@ -1,0 +1,27 @@
+# Manual-review deployment template only. This file does not create or deploy a service.
+# The Free plan is for a non-clinical prototype only; see DEPLOYMENT.md.
+services:
+  - type: web
+    name: face-eye-api-prototype
+    runtime: node
+    plan: free
+    rootDir: web-backend
+    buildCommand: npm ci
+    startCommand: npm start
+    autoDeployTrigger: "off"
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: CV_SERVICE_TOKEN
+        sync: false
