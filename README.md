@@ -67,18 +67,36 @@ The health endpoint reports API availability only. It does not establish that th
 | `scripts/`, `start-face-eye.ps1`, `stop-face-eye.ps1` | Guarded pipeline and local/cloud service automation. |
 | `requirements/`, `requirements.txt` | Target-specific dependency sets and legacy root package snapshot. |
 | `models/` | Required L2CS model artifacts for local inference. |
-| `docs/academic/` | Local-only SRS, proposal, and prototype-stage report; excluded because they contain student identifiers. |
+| `docs/academic/` | Anonymized public proposal, SRS, prototype and final reports, requirements matrix, and operating guide; private originals remain local. |
+| `docs/diagrams/`, `docs/testing/`, `docs/evaluation/`, `docs/screenshots/` | Reviewed software diagrams, test evidence, derived evaluation results, and anonymized application captures. |
 | `docs/archive/`, `docs/legacy-readmes.md` | Archived package inventory and prior README versions. |
 | `experiments/tools/` | Standalone ONNX comparison/export and model smoke utilities. |
 | `Dockerfile` | Legacy Python container recipe using `requirements/docker.txt`; it starts `main.py` directly and is not the deployed web stack or guarded Windows startup path. |
 
 The private `journals/` directory and local research datasets/logs remain on the owner's computer and are excluded from the current Git tree.
 
-Academic source and reports are kept in the local `docs/academic/` folder. The files contain student identifiers, so that folder is ignored and is not included in the public repository. No application screenshots are stored in the repository; the available reference images contain demo account details, so they are not published here.
+The original academic files and full-attribution final report remain local and ignored. The public copies below remove student identifiers and other private content. Original research runs, camera captures, and unredacted screenshots are not published.
+
+## Academic Documentation
+
+| Deliverable | Public file |
+| --- | --- |
+| Historical project proposal | [Anonymized proposal](docs/academic/project-proposal-public.pdf) |
+| Software Requirements Specification | [Anonymized SRS](docs/academic/software-requirements-specification-public.pdf) |
+| Prototype-stage report | [Anonymized prototype report](docs/academic/prototype-stage-report-public.pdf) |
+| Final UCS503P report | [Anonymized final report](docs/academic/final-project-report-public.pdf) |
+| Requirements traceability | [179-clause matrix](docs/academic/requirements-traceability-public.csv) |
+| UML, DFD, ER, architecture, sequences, activity and state diagrams | [15 diagrams with editable JSON/SVG](docs/diagrams/README.md) |
+| Automated test cases and execution evidence | [65-case register](docs/testing/test-cases.csv) · [Execution summary](docs/testing/execution-summary.md) |
+| Experimental results and performance graphs | [Evaluation index](docs/evaluation/README.md) |
+| Application screenshots | [Seven anonymized captures](docs/screenshots/README.md) |
+| Installation and deployment | [Academic operating guide](docs/academic/installation-and-deployment.md) · [Manual testing](MANUAL_TESTING.md) · [Deployed architecture](WEB_APP_ARCHITECTURE.md) |
+
+The [academic index](docs/academic/README.md) explains the publication boundary. Historical documents express earlier plans; the final report distinguishes implemented features, retained test evidence, pending measurements and clinical limitations. Public copies were rebuilt or rasterized after redaction so identifiers are not hidden in searchable PDF text or metadata.
 
 ## Screenshots
 
-No safe application screenshot is included. The repository's image assets are homepage artwork rather than captured application screens, and the supplied reference captures include demo account details. This README uses an architecture diagram instead of presenting artwork as a product screenshot.
+Seven privacy-reviewed application captures are available in the [screenshot index](docs/screenshots/README.md). Login values are redacted, the visible camera subject is fully masked, and patient examples use a synthetic demo record. The images document interface appearance; they do not establish a completed live integration test.
 
 ## Installation
 

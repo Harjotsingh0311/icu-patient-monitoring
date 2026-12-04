@@ -1,0 +1,78 @@
+{
+  "id": "12-telemetry-sequence",
+  "title": "Camera-to-dashboard telemetry",
+  "actors": [
+    "Python",
+    "FastAPI",
+    "Bridge",
+    "Express / Atlas",
+    "Browser"
+  ],
+  "steps": [
+    [
+      0,
+      0,
+      "Compute features; write local research row"
+    ],
+    [
+      0,
+      1,
+      "POST feature JSON with original capture time"
+    ],
+    [
+      1,
+      2,
+      "Poll response: latest cached features"
+    ],
+    [
+      2,
+      2,
+      "Validate freshness, identity and lease start"
+    ],
+    [
+      2,
+      3,
+      "POST features + token + source/session headers"
+    ],
+    [
+      3,
+      3,
+      "Validate; resolve session; transaction"
+    ],
+    [
+      3,
+      3,
+      "Dedupe; update events, sampled history and latest"
+    ],
+    [
+      3,
+      2,
+      "202 accepted or 200 duplicate"
+    ],
+    [
+      4,
+      3,
+      "Poll assigned patient live state"
+    ],
+    [
+      3,
+      4,
+      "Session + latestState + freshness"
+    ],
+    [
+      4,
+      4,
+      "Render actual metrics or unavailable state"
+    ]
+  ],
+  "sources": [
+    "logging_system/distress_logger.py",
+    "backend_sender.py",
+    "backend/main.py",
+    "web-backend/src/services/localFastApiForwarder.js",
+    "web-backend/src/controllers/telemetry.controller.js",
+    "web-frontend/src/App.jsx"
+  ],
+  "note": "Video follows a separate JPEG path and memory cache. Sampling may omit intermediate observations. This sequence is source-derived; the fresh automated path test uses fixture endpoints.",
+  "kind": "sequence"
+}

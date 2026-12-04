@@ -1,0 +1,380 @@
+
+> face-eye-web-backend@0.1.0 test
+> node --test --test-reporter=tap
+
+TAP version 13
+# Subtest: passwords use bcrypt cost 12 and verify without storing plaintext
+ok 1 - passwords use bcrypt cost 12 and verify without storing plaintext
+  ---
+  duration_ms: 848.5566
+  type: 'test'
+  ...
+# Subtest: login validation normalizes email and rejects unexpected fields
+ok 2 - login validation normalizes email and rejects unexpected fields
+  ---
+  duration_ms: 1.7379
+  type: 'test'
+  ...
+# Subtest: user creation validation requires a strong password and supported role
+ok 3 - user creation validation requires a strong password and supported role
+  ---
+  duration_ms: 0.5921
+  type: 'test'
+  ...
+# Subtest: JWT identifies user and role, expires in 15 minutes, and verifies signature
+ok 4 - JWT identifies user and role, expires in 15 minutes, and verifies signature
+  ---
+  duration_ms: 8.3772
+  type: 'test'
+  ...
+# Subtest: login controller rejects invalid input before any database query
+ok 5 - login controller rejects invalid input before any database query
+  ---
+  duration_ms: 1.4018
+  type: 'test'
+  ...
+# Subtest: authentication middleware rejects a missing bearer token
+ok 6 - authentication middleware rejects a missing bearer token
+  ---
+  duration_ms: 0.56
+  type: 'test'
+  ...
+# Subtest: role middleware rejects non-admin user creation and permits admin role
+ok 7 - role middleware rejects non-admin user creation and permits admin role
+  ---
+  duration_ms: 0.3636
+  type: 'test'
+  ...
+# Subtest: JWT helpers reject missing or short secrets
+ok 8 - JWT helpers reject missing or short secrets
+  ---
+  duration_ms: 0.4474
+  type: 'test'
+  ...
+# Subtest: lease sync reports idle, active, ended and expired states without exposing identity
+ok 9 - lease sync reports idle, active, ended and expired states without exposing identity
+  ---
+  duration_ms: 46.6424
+  type: 'test'
+  ...
+# Subtest: telemetry uploads only fresh matching samples under the current lease
+ok 10 - telemetry uploads only fresh matching samples under the current lease
+  ---
+  duration_ms: 14.1058
+  type: 'test'
+  ...
+# Subtest: stale and future telemetry are rejected locally and state logs do not repeat
+ok 11 - stale and future telemetry are rejected locally and state logs do not repeat
+  ---
+  duration_ms: 2.3175
+  type: 'test'
+  ...
+# Subtest: video waits for a changed frame after activation and stops on expiry
+ok 12 - video waits for a changed frame after activation and stops on expiry
+  ---
+  duration_ms: 2.682
+  type: 'test'
+  ...
+# Subtest: unexpected 409 reports only a sanitized code and explanation
+ok 13 - unexpected 409 reports only a sanitized code and explanation
+  ---
+  duration_ms: 1.6286
+  type: 'test'
+  ...
+# Subtest: video conflict logging excludes response details and a new session waits for a new frame
+ok 14 - video conflict logging excludes response details and a new session waits for a new frame
+  ---
+  duration_ms: 5.0179
+  type: 'test'
+  ...
+# Subtest: a failed lease-file write leaves the bridge inactive
+ok 15 - a failed lease-file write leaves the bridge inactive
+  ---
+  duration_ms: 1.855
+  type: 'test'
+  ...
+# Subtest: a queued sample is discarded when the session changes during an API outage
+ok 16 - a queued sample is discarded when the session changes during an API outage
+  ---
+  duration_ms: 9.3771
+  type: 'test'
+  ...
+# Subtest: cross-origin video metadata is exposed only to configured origins
+ok 17 - cross-origin video metadata is exposed only to configured origins
+  ---
+  duration_ms: 47.7754
+  type: 'test'
+  ...
+# Subtest: video controller response supplies the timestamp header used by React
+ok 18 - video controller response supplies the timestamp header used by React
+  ---
+  duration_ms: 1.2248
+  type: 'test'
+  ...
+# Subtest: closure between telemetry lookup and persistence rejects writes
+ok 19 - closure between telemetry lookup and persistence rejects writes
+  ---
+  duration_ms: 4.3364
+  type: 'test'
+  ...
+# Subtest: history query defaults to a bounded page and accepts ISO date filters
+ok 20 - history query defaults to a bounded page and accepts ISO date filters
+  ---
+  duration_ms: 5.4338
+  type: 'test'
+  ...
+# Subtest: history query caps page size and rejects NoSQL-shaped, unknown, and lexically invalid cursors
+ok 21 - history query caps page size and rejects NoSQL-shaped, unknown, and lexically invalid cursors
+  ---
+  duration_ms: 1.2488
+  type: 'test'
+  ...
+# Subtest: history date filters require valid ISO date-times and a non-reversed range
+ok 22 - history date filters require valid ISO date-times and a non-reversed range
+  ---
+  duration_ms: 1.4629
+  type: 'test'
+  ...
+# Subtest: sidecar upgrades the legacy local payload to validated idempotent wire metadata
+ok 23 - sidecar upgrades the legacy local payload to validated idempotent wire metadata
+  ---
+  duration_ms: 9.1772
+  type: 'test'
+  ...
+# Subtest: sidecar rejects incomplete source data and does not invent missing fields
+ok 24 - sidecar rejects incomplete source data and does not invent missing fields
+  ---
+  duration_ms: 0.715
+  type: 'test'
+  ...
+# Subtest: sidecar refuses stale local FastAPI state instead of refreshing it as live
+ok 25 - sidecar refuses stale local FastAPI state instead of refreshing it as live
+  ---
+  duration_ms: 53.3242
+  type: 'test'
+  ...
+# Subtest: event transition policy detects only changes in actual boolean episode flags
+ok 26 - event transition policy detects only changes in actual boolean episode flags
+  ---
+  duration_ms: 0.4216
+  type: 'test'
+  ...
+# Subtest: poll deduplicates identical source state and forwards the latest ordinary sample at the configured rate
+ok 27 - poll deduplicates identical source state and forwards the latest ordinary sample at the configured rate
+  ---
+  duration_ms: 6.6693
+  type: 'test'
+  ...
+# Subtest: episode transitions bypass the ordinary sample interval
+ok 28 - episode transitions bypass the ordinary sample interval
+  ---
+  duration_ms: 2.42
+  type: 'test'
+  ...
+# Subtest: an unsent sample is discarded if it becomes stale during a transient API outage
+ok 29 - an unsent sample is discarded if it becomes stale during a transient API outage
+  ---
+  duration_ms: 1.5882
+  type: 'test'
+  ...
+# Subtest: sidecar permits only loopback FastAPI sources and HTTPS or loopback API targets
+ok 30 - sidecar permits only loopback FastAPI sources and HTTPS or loopback API targets
+  ---
+  duration_ms: 0.8272
+  type: 'test'
+  ...
+# Subtest: User accepts documented roles and normalizes email
+ok 31 - User accepts documented roles and normalizes email
+  ---
+  duration_ms: 11.4041
+  type: 'test'
+  ...
+# Subtest: User rejects unsupported roles
+ok 32 - User rejects unsupported roles
+  ---
+  duration_ms: 2.3005
+  type: 'test'
+  ...
+# Subtest: Patient requires minimal fields and strips unsupported personal data
+ok 33 - Patient requires minimal fields and strips unsupported personal data
+  ---
+  duration_ms: 6.2285
+  type: 'test'
+  ...
+# Subtest: Patient rejects non-integer age
+ok 34 - Patient rejects non-integer age
+  ---
+  duration_ms: 1.3104
+  type: 'test'
+  ...
+# Subtest: MonitoringSession defaults to an open active session
+ok 35 - MonitoringSession defaults to an open active session
+  ---
+  duration_ms: 1.412
+  type: 'test'
+  ...
+# Subtest: Telemetry keeps missing gaze values absent and accepts explicit null
+ok 36 - Telemetry keeps missing gaze values absent and accepts explicit null
+  ---
+  duration_ms: 4.9243
+  type: 'test'
+  ...
+# Subtest: Telemetry rejects out-of-range scores and negative saccade counts
+ok 37 - Telemetry rejects out-of-range scores and negative saccade counts
+  ---
+  duration_ms: 2.6936
+  type: 'test'
+  ...
+# Subtest: MonitoringEvent accepts only pipeline episode types
+ok 38 - MonitoringEvent accepts only pipeline episode types
+  ---
+  duration_ms: 2.0379
+  type: 'test'
+  ...
+# Subtest: LatestState stores actual session presence and declares one latest state per session
+ok 39 - LatestState stores actual session presence and declares one latest state per session
+  ---
+  duration_ms: 1.2501
+  type: 'test'
+  ...
+# Subtest: Required indexes are declared without a telemetry TTL retention policy
+ok 40 - Required indexes are declared without a telemetry TTL retention policy
+  ---
+  duration_ms: 0.9488
+  type: 'test'
+  ...
+# Subtest: proxy trust stays disabled locally and only enables a validated hop count
+ok 41 - proxy trust stays disabled locally and only enables a validated hop count
+  ---
+  duration_ms: 4265.8243
+  type: 'test'
+  ...
+# Subtest: isolated Atlas path persists forwarded telemetry and serves authenticated live metrics
+ok 42 - isolated Atlas path persists forwarded telemetry and serves authenticated live metrics # SKIP
+  ---
+  duration_ms: 0.8964
+  type: 'test'
+  ...
+# Subtest: Python-style feature reaches live snapshot through real HTTP lease sync and forwarding
+ok 43 - Python-style feature reaches live snapshot through real HTTP lease sync and forwarding
+  ---
+  duration_ms: 150.2307
+  type: 'test'
+  ...
+# Subtest: feature schema accepts actual pipeline fields and keeps unavailable gaze values nullable
+ok 44 - feature schema accepts actual pipeline fields and keeps unavailable gaze values nullable
+  ---
+  duration_ms: 11.0926
+  type: 'test'
+  ...
+# Subtest: feature schema preserves available gaze dynamics and face-confidence values
+ok 45 - feature schema preserves available gaze dynamics and face-confidence values
+  ---
+  duration_ms: 1.0086
+  type: 'test'
+  ...
+# Subtest: feature schema rejects invalid clinical-score ranges and unsupported behavior values
+ok 46 - feature schema rejects invalid clinical-score ranges and unsupported behavior values
+  ---
+  duration_ms: 1.0202
+  type: 'test'
+  ...
+# Subtest: feature version policy requires idempotency metadata after legacy schema 1.0
+ok 47 - feature version policy requires idempotency metadata after legacy schema 1.0
+  ---
+  duration_ms: 0.3717
+  type: 'test'
+  ...
+# Subtest: CV service tokens compare only when both configured and identical
+ok 48 - CV service tokens compare only when both configured and identical
+  ---
+  duration_ms: 0.3454
+  type: 'test'
+  ...
+# Subtest: history sampling stores the first sample and every event transition, bounded between samples
+ok 49 - history sampling stores the first sample and every event transition, bounded between samples
+  ---
+  duration_ms: 0.2642
+  type: 'test'
+  ...
+# Subtest: session activity is derived from actual feature payload age and preserves ended state
+ok 50 - session activity is derived from actual feature payload age and preserves ended state
+  ---
+  duration_ms: 0.1994
+  type: 'test'
+  ...
+# Subtest: snapshot freshness is independent of session activity and missing snapshots are stale
+ok 51 - snapshot freshness is independent of session activity and missing snapshots are stale
+  ---
+  duration_ms: 1.3057
+  type: 'test'
+  ...
+# Subtest: event mapping corresponds only to the five pipeline episode flags
+ok 52 - event mapping corresponds only to the five pipeline episode flags
+  ---
+  duration_ms: 0.4577
+  type: 'test'
+  ...
+# Subtest: video forwarder ignores non-JPEG and malformed frame bodies
+ok 53 - video forwarder ignores non-JPEG and malformed frame bodies
+  ---
+  duration_ms: 3.188
+  type: 'test'
+  ...
+# Subtest: video forwarder authenticates JPEG posts and suppresses unchanged frames
+ok 54 - video forwarder authenticates JPEG posts and suppresses unchanged frames
+  ---
+  duration_ms: 3.2405
+  type: 'test'
+  ...
+# Subtest: video forwarder retries a 503 after backoff and catches frame-body read failures
+ok 55 - video forwarder retries a 503 after backoff and catches frame-body read failures
+  ---
+  duration_ms: 3.4387
+  type: 'test'
+  ...
+# Subtest: patient creation accepts the minimum record and rejects unsupported identity fields
+ok 56 - patient creation accepts the minimum record and rejects unsupported identity fields
+  ---
+  duration_ms: 5.878
+  type: 'test'
+  ...
+# Subtest: patient update requires at least one allowed field
+ok 57 - patient update requires at least one allowed field
+  ---
+  duration_ms: 1.7226
+  type: 'test'
+  ...
+# Subtest: patient list validation rejects NoSQL operator-shaped input and invalid page sizes
+ok 58 - patient list validation rejects NoSQL operator-shaped input and invalid page sizes
+  ---
+  duration_ms: 0.7331
+  type: 'test'
+  ...
+# Subtest: session start defaults legacy schema version and rejects extra fields
+ok 59 - session start defaults legacy schema version and rejects extra fields
+  ---
+  duration_ms: 0.5522
+  type: 'test'
+  ...
+# Subtest: session closure accepts only an ended status
+ok 60 - session closure accepts only an ended status
+  ---
+  duration_ms: 0.3284
+  type: 'test'
+  ...
+# Subtest: patient permissions are scoped to assignments and nurses remain read-only
+ok 61 - patient permissions are scoped to assignments and nurses remain read-only
+  ---
+  duration_ms: 0.2379
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 60
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 4507.3675

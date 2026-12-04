@@ -1,0 +1,69 @@
+{
+  "id": "14-session-state",
+  "title": "Session state machine",
+  "nodes": [
+    [
+      "n",
+      "No open session",
+      1,
+      0
+    ],
+    [
+      "a",
+      "Active\nDerived age \u2264 offline threshold",
+      0,
+      1
+    ],
+    [
+      "o",
+      "Offline\nDerived age > offline threshold",
+      2,
+      1
+    ],
+    [
+      "e",
+      "Ended\nPersisted endedAt",
+      1,
+      2
+    ]
+  ],
+  "edges": [
+    [
+      "n",
+      "a",
+      "Authorized start"
+    ],
+    [
+      "a",
+      "o",
+      "No new feature; age exceeds 30 s default"
+    ],
+    [
+      "o",
+      "a",
+      "Accepted current feature"
+    ],
+    [
+      "a",
+      "e",
+      "Authorized end"
+    ],
+    [
+      "o",
+      "e",
+      "Authorized end"
+    ],
+    [
+      "e",
+      "e",
+      "Repeat end returns existing record"
+    ]
+  ],
+  "sources": [
+    "web-backend/src/services/telemetry-policy.js",
+    "web-backend/src/controllers/session.controller.js",
+    "web-backend/src/controllers/telemetry.controller.js"
+  ],
+  "note": "Offline is derived from lastPayloadAt or startedAt. Freshness (5 s default) is separate. Ended is terminal for that record; a later start creates a new record. Lease renewal can continue for an open offline session.",
+  "kind": "flow"
+}

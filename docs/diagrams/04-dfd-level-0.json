@@ -1,0 +1,65 @@
+{
+  "id": "04-dfd-level-0",
+  "title": "DFD Level 0 \u2014 system context",
+  "nodes": [
+    [
+      "camera",
+      "Camera",
+      0,
+      0
+    ],
+    [
+      "staff",
+      "Authorized staff",
+      2,
+      0
+    ],
+    [
+      "system",
+      "0 FACE + EYE monitoring system",
+      1,
+      1
+    ],
+    [
+      "op",
+      "Local research operator",
+      1,
+      2
+    ]
+  ],
+  "edges": [
+    [
+      "camera",
+      "system",
+      "RGB frames"
+    ],
+    [
+      "staff",
+      "system",
+      "Credentials / patient and session requests"
+    ],
+    [
+      "system",
+      "staff",
+      "Preview / metrics / history"
+    ],
+    [
+      "op",
+      "system",
+      "Start / stop local processing"
+    ],
+    [
+      "system",
+      "op",
+      "Local research outputs"
+    ]
+  ],
+  "sources": [
+    "main.py",
+    "web-frontend/src/App.jsx",
+    "web-backend/src/routes",
+    "logging_system/distress_logger.py"
+  ],
+  "note": "Logical boundary contains local processing, cloud API, storage and web application. Physical hosting is shown separately.",
+  "kind": "flow"
+}

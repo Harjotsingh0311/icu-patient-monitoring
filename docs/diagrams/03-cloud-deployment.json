@@ -1,0 +1,66 @@
+{
+  "id": "03-cloud-deployment",
+  "title": "Hybrid cloud deployment",
+  "nodes": [
+    [
+      "c",
+      "Camera workstation\nPython + FastAPI + Node bridge",
+      0,
+      0
+    ],
+    [
+      "r",
+      "Render service\nExpress / Mongoose",
+      0,
+      1
+    ],
+    [
+      "d",
+      "MongoDB Atlas\nSix collections",
+      0,
+      2
+    ],
+    [
+      "v",
+      "Vercel\nReact static build",
+      2,
+      0
+    ],
+    [
+      "b",
+      "Remote clinical browser\nJWT in page memory",
+      2,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      "c",
+      "r",
+      "HTTPS; service token"
+    ],
+    [
+      "r",
+      "d",
+      "MongoDB TLS"
+    ],
+    [
+      "v",
+      "b",
+      "HTTPS assets"
+    ],
+    [
+      "b",
+      "r",
+      "HTTPS; bearer JWT"
+    ]
+  ],
+  "sources": [
+    "README.md",
+    "start-face-eye.ps1",
+    "web-backend/src/db.js",
+    "web-frontend/src/lib/api.js"
+  ],
+  "note": "FastAPI binds 127.0.0.1:8000 with one worker. The workstation requires outbound access. No public inbound camera port. Local mode adds Express :4000 and Vite :5173 on the workstation.",
+  "kind": "flow"
+}

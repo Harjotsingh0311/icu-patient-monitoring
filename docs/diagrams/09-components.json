@@ -1,0 +1,79 @@
+{
+  "id": "09-components",
+  "title": "Implemented component interfaces",
+  "nodes": [
+    [
+      "0",
+      "Guarded launcher / PowerShell orchestrator",
+      0,
+      0
+    ],
+    [
+      "1",
+      "Python CV and logging modules",
+      0,
+      1
+    ],
+    [
+      "2",
+      "FastAPI local transport adapter",
+      0,
+      2
+    ],
+    [
+      "3",
+      "Node local lease / telemetry / video services",
+      0,
+      3
+    ],
+    [
+      "4",
+      "Express routers \u2192 controllers \u2192 Mongoose",
+      0,
+      4
+    ],
+    [
+      "5",
+      "React App \u2192 live / patient / history / admin views",
+      0,
+      5
+    ]
+  ],
+  "edges": [
+    [
+      "0",
+      "1",
+      "Exact run output + lease path"
+    ],
+    [
+      "1",
+      "2",
+      "POST /api/face-eye/features; /api/stream/face"
+    ],
+    [
+      "2",
+      "3",
+      "GET latest JSON and JPEG"
+    ],
+    [
+      "3",
+      "4",
+      "GET session-config; POST features and video/frame"
+    ],
+    [
+      "4",
+      "5",
+      "JWT-protected REST responses"
+    ]
+  ],
+  "sources": [
+    "scripts/start_preserved_pipeline.py",
+    "start-face-eye.ps1",
+    "backend/main.py",
+    "web-backend/src/scripts/runLocalBridge.js",
+    "web-backend/src/app.js",
+    "web-frontend/src/App.jsx"
+  ],
+  "note": "Lease JSON is a local filesystem interface between the bridge and logger. React receives the API origin through Vite configuration. Existing frontend/ is a separate legacy FastAPI static interface.",
+  "kind": "flow"
+}

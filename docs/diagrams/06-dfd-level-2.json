@@ -1,0 +1,135 @@
+{
+  "id": "06-dfd-level-2",
+  "title": "DFD Level 2 \u2014 expand process 4.0",
+  "nodes": [
+    [
+      "0",
+      "4.1 Authenticate CV token; validate payload",
+      0,
+      0
+    ],
+    [
+      "1",
+      "4.2 Resolve active patient + open source session",
+      0,
+      1
+    ],
+    [
+      "2",
+      "4.3 Conditionally update session presence\nBegin MongoDB transaction",
+      0,
+      2
+    ],
+    [
+      "3",
+      "4.4 Check sequence / capture deduplication",
+      0,
+      3
+    ],
+    [
+      "4",
+      "4.5 Apply event transitions; sample history",
+      0,
+      4
+    ],
+    [
+      "5",
+      "4.6 Update latest state and commit",
+      0,
+      5
+    ],
+    [
+      "6",
+      "4.7 Return accepted / duplicate response",
+      0,
+      6
+    ],
+    [
+      "store",
+      "D2 Atlas\nSession / latest / event / history",
+      2,
+      3
+    ],
+    [
+      "input",
+      "Bridge input",
+      2,
+      0
+    ],
+    [
+      "output",
+      "Bridge response",
+      2,
+      6
+    ]
+  ],
+  "edges": [
+    [
+      "0",
+      "1",
+      "Validated payload"
+    ],
+    [
+      "1",
+      "2",
+      "Matching identity"
+    ],
+    [
+      "2",
+      "3",
+      "Open-session write succeeds"
+    ],
+    [
+      "3",
+      "4",
+      "New sample"
+    ],
+    [
+      "4",
+      "5",
+      "Snapshot and event references"
+    ],
+    [
+      "5",
+      "6",
+      "Committed result"
+    ],
+    [
+      "input",
+      "0",
+      "Token + headers + JSON"
+    ],
+    [
+      "2",
+      "store",
+      "Conditional session write"
+    ],
+    [
+      "store",
+      "3",
+      "Sequence / snapshot lookup"
+    ],
+    [
+      "4",
+      "store",
+      "Events / sampled history"
+    ],
+    [
+      "5",
+      "store",
+      "Latest state / commit"
+    ],
+    [
+      "6",
+      "output",
+      "Accepted / duplicate status"
+    ]
+  ],
+  "sources": [
+    "web-backend/src/routes/telemetry.routes.js",
+    "web-backend/src/controllers/telemetry.controller.js",
+    "web-backend/src/services/telemetry-policy.js"
+  ],
+  "note": "Invalid requests return 401/422/404/409 as applicable. Duplicate branches return without creating another history record. Transaction failure aborts writes. D2 stores sessions, events, snapshots and latest state.",
+  "kind": "flow"
+}

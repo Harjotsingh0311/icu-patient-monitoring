@@ -1,0 +1,9 @@
+# Keep public academic PDFs and image evidence binary in Git.
+docs/academic/*.pdf -diff -text
+docs/diagrams/*.pdf -diff -text
+docs/diagrams/*.png -diff -text
+docs/diagrams/*.svg text eol=lf
+docs/evaluation/*.pdf -diff -text
+docs/evaluation/*.png -diff -text
+docs/evaluation/*.svg text eol=lf
+docs/screenshots/*.png -diff -text

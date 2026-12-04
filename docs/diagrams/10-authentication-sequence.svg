@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="722.88pt" viewBox="0 0 792 722.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:34:14.424602</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 722.88
+L 792 722.88
+L 792 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 134.64 146.071614
+L 134.64 562.949032
+" clip-path="url(#p102674641c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 308.88 146.071614
+L 308.88 562.949032
+" clip-path="url(#p102674641c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 483.12 146.071614
+L 483.12 562.949032
+" clip-path="url(#p102674641c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 657.36 146.071614
+L 657.36 562.949032
+" clip-path="url(#p102674641c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 109.159531 127.381137
+L 160.120469 127.381137
+Q 165.620469 127.381137 165.620469 121.881137
+L 165.620469 111.2352
+Q 165.620469 105.7352 160.120469 105.7352
+L 109.159531 105.7352
+Q 103.659531 105.7352 103.659531 111.2352
+L 103.659531 121.881137
+Q 103.659531 127.381137 109.159531 127.381137
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="134.64" y="119.593481" transform="rotate(-0 134.64 119.593481)">Browser</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 284.649063 127.381137
+L 333.110938 127.381137
+Q 338.610938 127.381137 338.610938 121.881137
+L 338.610938 111.2352
+Q 338.610938 105.7352 333.110938 105.7352
+L 284.649063 105.7352
+Q 279.149063 105.7352 279.149063 111.2352
+L 279.149063 121.881137
+Q 279.149063 127.381137 284.649063 127.381137
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="308.88" y="119.593481" transform="rotate(-0 308.88 119.593481)">Express</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 444.311484 127.381137
+L 521.928516 127.381137
+Q 527.428516 127.381137 527.428516 121.881137
+L 527.428516 111.2352
+Q 527.428516 105.7352 521.928516 105.7352
+L 444.311484 105.7352
+Q 438.811484 105.7352 438.811484 111.2352
+L 438.811484 121.881137
+Q 438.811484 127.381137 444.311484 127.381137
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="483.12" y="119.593481" transform="rotate(-0 483.12 119.593481)">Auth service</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 627.719297 127.381137
+L 687.000703 127.381137
+Q 692.500703 127.381137 692.500703 121.881137
+L 692.500703 111.2352
+Q 692.500703 105.7352 687.000703 105.7352
+L 627.719297 105.7352
+Q 622.219297 105.7352 622.219297 111.2352
+L 622.219297 121.881137
+Q 622.219297 127.381137 627.719297 127.381137
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="657.36" y="119.507543" transform="rotate(-0 657.36 119.507543)">MongoDB</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 136.641995 164.517517
+Q 221.760989 164.517517 305.426539 164.517517
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 301.426539 162.517517
+L 305.426539 164.517517
+L 301.426539 166.517517
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_7">
+     <path d="M 140.339297 161.1105
+L 303.180703 161.1105
+L 303.180703 150.844094
+L 140.339297 150.844094
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="158.322766" transform="rotate(-0 221.76 158.322766)">POST /api/v1/auth/login — credentials</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_8">
+     <path d="M 258.162227 213.256598
+L 359.597773 213.256598
+L 359.597773 189.562051
+L 258.162227 189.562051
+z
+" style="fill: #ffffff; stroke: #c4d6ce; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(261.137227 198.995723)">Rate limit and schema</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(287.955391 208.513863)">validation</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 310.881995 238.301131
+Q 483.120464 238.301131 653.905489 238.301131
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 649.905489 236.301131
+L 653.905489 238.301131
+L 649.905489 240.301131
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_10">
+     <path d="M 412.35418 234.894114
+L 553.88582 234.894114
+L 553.88582 224.627708
+L 412.35418 224.627708
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="483.12" y="232.10638" transform="rotate(-0 483.12 232.10638)">Find user; include passwordHash</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 655.358005 275.192938
+Q 483.119536 275.192938 312.334511 275.192938
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 316.334511 277.192938
+L 312.334511 275.192938
+L 316.334511 273.192938
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_12">
+     <path d="M 457.487852 271.785921
+L 508.752148 271.785921
+L 508.752148 261.519515
+L 457.487852 261.519515
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="483.12" y="268.998187" transform="rotate(-0 483.12 268.998187)">User record</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 310.881995 312.084745
+Q 396.000989 312.084745 479.666539 312.084745
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 475.666539 310.084745
+L 479.666539 312.084745
+L 475.666539 314.084745
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <g id="patch_14">
+     <path d="M 320.132187 308.677728
+L 471.867812 308.677728
+L 471.867812 298.411322
+L 320.132187 298.411322
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="305.889994" transform="rotate(-0 396 305.889994)">Verify bcrypt; check active account</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 481.118005 348.976552
+Q 395.999011 348.976552 312.333461 348.976552
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 316.333461 350.976552
+L 312.333461 348.976552
+L 316.333461 346.976552
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <g id="patch_16">
+     <path d="M 331.814375 345.569535
+L 460.185625 345.569535
+L 460.185625 335.303129
+L 331.814375 335.303129
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="342.781801" transform="rotate(-0 396 342.781801)">Signed JWT, 15-minute expiry</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 306.878005 385.868359
+Q 221.759011 385.868359 138.093461 385.868359
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 142.093461 387.868359
+L 138.093461 385.868359
+L 142.093461 383.868359
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <g id="patch_18">
+     <path d="M 148.442852 382.461342
+L 295.077148 382.461342
+L 295.077148 372.194936
+L 148.442852 372.194936
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="379.673607" transform="rotate(-0 221.76 379.673607)">Public user + bearer access token</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 136.641995 422.760166
+Q 221.760989 422.760166 305.426539 422.760166
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 301.426539 420.760166
+L 305.426539 422.760166
+L 301.426539 424.760166
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <g id="patch_20">
+     <path d="M 147.847187 419.353149
+L 295.672812 419.353149
+L 295.672812 409.086742
+L 147.847187 409.086742
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="416.565414" transform="rotate(-0 221.76 416.565414)">Protected request with bearer JWT</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 310.881995 459.651972
+Q 483.120464 459.651972 653.905489 459.651972
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 649.905489 457.651972
+L 653.905489 459.651972
+L 649.905489 461.651972
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <g id="patch_22">
+     <path d="M 412.959141 456.244956
+L 553.280859 456.244956
+L 553.280859 445.978549
+L 412.959141 445.978549
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="483.12" y="453.457221" transform="rotate(-0 483.12 453.457221)">Load current user / tokenVersion</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_23">
+     <path d="M 258.62707 508.391053
+L 359.13293 508.391053
+L 359.13293 484.696506
+L 258.62707 484.696506
+z
+" style="fill: #ffffff; stroke: #c4d6ce; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(261.60207 494.130178)">Verify role and patient</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(284.160937 503.648318)">assignment</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 306.878005 533.435586
+Q 221.759011 533.435586 138.093461 533.435586
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 142.093461 535.435586
+L 138.093461 533.435586
+L 142.093461 531.435586
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <g id="patch_25">
+     <path d="M 158.026602 530.028569
+L 285.493398 530.028569
+L 285.493398 519.762163
+L 158.026602 519.762163
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="527.240835" transform="rotate(-0 221.76 527.240835)">Authorized data, or 401 / 403</text>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #174c3d" x="396" y="33.9139" transform="rotate(-0 396 33.9139)">FACE + EYE  |  Authentication sequence</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #45574f" x="39.6" y="695.707481" transform="rotate(-0 39.6 695.707481)">Credentials and tokens are omitted from the diagram. JWT is held in browser page memory. Invalid credentials produce a generic error.</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #65766f" x="39.6" y="714.20544" transform="rotate(-0 39.6 714.20544)">Source mapping in editable JSON; see final-report evidence index</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p102674641c">
+   <rect x="47.52" y="72.288" width="696.96" height="534.9312"/>
+  </clipPath>
+ </defs>
+</svg>

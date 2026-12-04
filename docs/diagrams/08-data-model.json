@@ -1,0 +1,84 @@
+{
+  "id": "08-data-model",
+  "title": "MongoDB logical data model",
+  "nodes": [
+    [
+      "u",
+      "users\n_id; role; status; passwordHash",
+      0,
+      0
+    ],
+    [
+      "p",
+      "patients\n_id; patientRef\nassignedDoctorId; assignedNurseIds[]",
+      2,
+      0
+    ],
+    [
+      "s",
+      "monitoring_sessions\n_id; patientId; cvSourceId\nstartedAt; endedAt; lastPayloadAt",
+      1,
+      1
+    ],
+    [
+      "t",
+      "face_eye_snapshots\nsessionId; patientId; sequence\ncapturedAt; payload",
+      0,
+      2
+    ],
+    [
+      "l",
+      "latest_states\nsessionId UNIQUE; patientId\nsnapshot; snapshotReceivedAt",
+      1,
+      3
+    ],
+    [
+      "e",
+      "monitoring_events\nsessionId; patientId; eventType\nstartedAt; endedAt; peakValue",
+      2,
+      2
+    ]
+  ],
+  "edges": [
+    [
+      "u",
+      "p",
+      "Assignments: user 0..* patients"
+    ],
+    [
+      "u",
+      "s",
+      "startedBy / endedBy: user 0..* sessions"
+    ],
+    [
+      "p",
+      "s",
+      "Patient 1 : 0..* sessions"
+    ],
+    [
+      "s",
+      "t",
+      "Session 1 : 0..*"
+    ],
+    [
+      "s",
+      "l",
+      "Session 1 : 0..1"
+    ],
+    [
+      "s",
+      "e",
+      "Session 1 : 0..*"
+    ]
+  ],
+  "sources": [
+    "web-backend/src/models/user.model.js",
+    "web-backend/src/models/patient.model.js",
+    "web-backend/src/models/monitoring-session.model.js",
+    "web-backend/src/models/telemetry-record.model.js",
+    "web-backend/src/models/latest-state.model.js",
+    "web-backend/src/models/monitoring-event.model.js"
+  ],
+  "note": "ObjectId references are application-enforced. Patient and source each have at most one open session. Child records also reference patientId. latest_states optionally references its stored snapshot. No video collection or declared telemetry TTL. Physical Atlas indexes were not inspected.",
+  "kind": "flow"
+}

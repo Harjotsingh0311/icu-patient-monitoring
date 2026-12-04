@@ -1,0 +1,105 @@
+{
+  "id": "01-use-cases",
+  "title": "Implemented use cases",
+  "nodes": [
+    [
+      "a",
+      "Administrator",
+      0,
+      0
+    ],
+    [
+      "b",
+      "Doctor / nurse",
+      0,
+      2
+    ],
+    [
+      "c",
+      "Local CV service",
+      0,
+      4
+    ],
+    [
+      "u",
+      "Create accounts; staff directory",
+      2,
+      0
+    ],
+    [
+      "p",
+      "Create / edit patients\nAdmin or doctor; archive by admin",
+      2,
+      1
+    ],
+    [
+      "l",
+      "Read assigned live video and metrics",
+      2,
+      2
+    ],
+    [
+      "s",
+      "Start / end assigned sessions",
+      2,
+      3
+    ],
+    [
+      "h",
+      "Read assigned history and summary",
+      2,
+      4
+    ],
+    [
+      "i",
+      "Read lease; upload frames / features",
+      2,
+      5
+    ]
+  ],
+  "edges": [
+    [
+      "a",
+      "u",
+      "authorized"
+    ],
+    [
+      "a",
+      "p",
+      "authorized"
+    ],
+    [
+      "b",
+      "l",
+      "assigned"
+    ],
+    [
+      "b",
+      "s",
+      "assigned"
+    ],
+    [
+      "b",
+      "h",
+      "assigned"
+    ],
+    [
+      "c",
+      "i",
+      "service token"
+    ],
+    [
+      "b",
+      "p",
+      "Doctor only"
+    ]
+  ],
+  "sources": [
+    "web-backend/src/routes/auth.routes.js",
+    "web-backend/src/routes/patient.routes.js",
+    "web-backend/src/routes/session.routes.js",
+    "web-backend/src/routes/telemetry.routes.js"
+  ],
+  "note": "Human users sign in. Nurses have read-only patient records but can control sessions. Doctor patient editing is assignment-scoped. Family portal, messaging and alert acknowledgement are proposed and absent.",
+  "kind": "usecase"
+}

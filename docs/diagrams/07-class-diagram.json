@@ -1,0 +1,103 @@
+{
+  "id": "07-class-diagram",
+  "title": "Selected runtime class relationships",
+  "nodes": [
+    [
+      "main",
+      "main()\nComposition root",
+      0,
+      3
+    ],
+    [
+      "track",
+      "PatientTracker\nupdate(boxes); patient_confirmed",
+      2,
+      0
+    ],
+    [
+      "gaze",
+      "GazeEstimator\nestimate(frame)",
+      2,
+      1
+    ],
+    [
+      "pipe",
+      "l2cs.Pipeline\nstep(frame); predict_gaze(frame)",
+      2,
+      2
+    ],
+    [
+      "log",
+      "DistressLogger\nlog_frame; _active_subject_id",
+      2,
+      3
+    ],
+    [
+      "temp",
+      "TemporalFeatureBuffer\npush; stats; ema",
+      2,
+      4
+    ],
+    [
+      "base",
+      "BaselineManager\nupdate; z_score; ready",
+      2,
+      5
+    ],
+    [
+      "ep",
+      "EpisodeDetector\nupdate; active_episodes",
+      2,
+      6
+    ]
+  ],
+  "edges": [
+    [
+      "main",
+      "track",
+      "creates / uses"
+    ],
+    [
+      "main",
+      "gaze",
+      "creates / uses"
+    ],
+    [
+      "main",
+      "log",
+      "creates / uses"
+    ],
+    [
+      "gaze",
+      "pipe",
+      "owns pipeline"
+    ],
+    [
+      "main",
+      "temp",
+      "uses"
+    ],
+    [
+      "main",
+      "base",
+      "uses"
+    ],
+    [
+      "main",
+      "ep",
+      "uses"
+    ]
+  ],
+  "sources": [
+    "main.py",
+    "tracking/patient_tracker.py",
+    "eye/gaze_estimator.py",
+    "l2cs/pipeline.py",
+    "logging_system/distress_logger.py",
+    "temporal/feature_buffer.py",
+    "baseline/baseline_manager.py",
+    "episodes/episode_detector.py"
+  ],
+  "note": "Selected implemented Python classes and their public operations. main() is a module function. ClinicalIndices and AUFrame are value objects passed among these modules. Arrows denote dependency, not inheritance.",
+  "kind": "flow"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "11-session-lease-sequence",
+  "title": "Monitoring session and lease",
+  "actors": [
+    "Browser",
+    "Express / Atlas",
+    "Local bridge",
+    "Python logger"
+  ],
+  "steps": [
+    [
+      0,
+      1,
+      "POST patient sessions \u2014 chosen source"
+    ],
+    [
+      1,
+      1,
+      "Create one open session; enforce unique indexes"
+    ],
+    [
+      1,
+      0,
+      "Authoritative session"
+    ],
+    [
+      2,
+      1,
+      "Poll GET session-config?sourceId"
+    ],
+    [
+      1,
+      2,
+      "Session identity + original start + expiry"
+    ],
+    [
+      2,
+      3,
+      "Atomically write run-specific lease file"
+    ],
+    [
+      2,
+      1,
+      "Renew lease periodically"
+    ],
+    [
+      1,
+      2,
+      "Same start timestamp; advancing expiry"
+    ],
+    [
+      0,
+      0,
+      "End clicked; block duplicates and older polls"
+    ],
+    [
+      0,
+      1,
+      "PATCH session \u2014 ended"
+    ],
+    [
+      1,
+      1,
+      "Transaction: close session and active events"
+    ],
+    [
+      1,
+      0,
+      "Stored endedAt; repeated closure is idempotent"
+    ],
+    [
+      2,
+      1,
+      "Next lease poll"
+    ],
+    [
+      1,
+      2,
+      "Inactive lease"
+    ],
+    [
+      2,
+      3,
+      "Invalidate lease; pause uploads"
+    ],
+    [
+      3,
+      3,
+      "Continue CV and local research logging"
+    ]
+  ],
+  "sources": [
+    "web-frontend/src/App.jsx",
+    "web-backend/src/controllers/session.controller.js",
+    "web-backend/src/controllers/telemetry.controller.js",
+    "web-backend/src/services/localSessionConfigSync.js",
+    "logging_system/distress_logger.py"
+  ],
+  "note": "Lease expiry also stops forwarding if renewal fails. Late upload races can receive 409. Ending the session does not stop the independent camera process.",
+  "kind": "sequence"
+}

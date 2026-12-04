@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="964.8pt" viewBox="0 0 576 964.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:34:14.162384</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 964.8
+L 576 964.8
+L 576 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 288 206.141857
+Q 288 232.472877 288 257.462256
+" clip-path="url(#p9f8a3de525)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 290.6 252.262256
+L 288 257.462256
+L 285.4 252.262256
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 288 319.467572
+Q 288 345.798592 288 370.787971
+" clip-path="url(#p9f8a3de525)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 290.6 365.587971
+L 288 370.787971
+L 285.4 365.587971
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 288 432.793286
+Q 288 459.124306 288 484.113685
+" clip-path="url(#p9f8a3de525)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 290.6 478.913685
+L 288 484.113685
+L 285.4 478.913685
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 288 546.119
+Q 288 572.45002 288 597.439399
+" clip-path="url(#p9f8a3de525)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 290.6 592.239399
+L 288 597.439399
+L 285.4 592.239399
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 288 659.444715
+Q 288 685.775734 288 710.765114
+" clip-path="url(#p9f8a3de525)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 290.6 705.565114
+L 288 710.765114
+L 285.4 705.565114
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 88.868571 145.776686
+L 487.131429 145.776686
+Q 492.562286 145.776686 492.562286 147.476571
+L 492.562286 204.139429
+Q 492.562286 205.839314 487.131429 205.839314
+L 88.868571 205.839314
+Q 83.437714 205.839314 83.437714 204.139429
+L 83.437714 147.476571
+Q 83.437714 145.776686 88.868571 145.776686
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 88.868571 259.1024
+L 487.131429 259.1024
+Q 492.562286 259.1024 492.562286 260.802286
+L 492.562286 317.465143
+Q 492.562286 319.165029 487.131429 319.165029
+L 88.868571 319.165029
+Q 83.437714 319.165029 83.437714 317.465143
+L 83.437714 260.802286
+Q 83.437714 259.1024 88.868571 259.1024
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 88.868571 372.428114
+L 487.131429 372.428114
+Q 492.562286 372.428114 492.562286 374.128
+L 492.562286 430.790857
+Q 492.562286 432.490743 487.131429 432.490743
+L 88.868571 432.490743
+Q 83.437714 432.490743 83.437714 430.790857
+L 83.437714 374.128
+Q 83.437714 372.428114 88.868571 372.428114
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 88.868571 485.753829
+L 487.131429 485.753829
+Q 492.562286 485.753829 492.562286 487.453714
+L 492.562286 544.116571
+Q 492.562286 545.816457 487.131429 545.816457
+L 88.868571 545.816457
+Q 83.437714 545.816457 83.437714 544.116571
+L 83.437714 487.453714
+Q 83.437714 485.753829 88.868571 485.753829
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 88.868571 599.079543
+L 487.131429 599.079543
+Q 492.562286 599.079543 492.562286 600.779429
+L 492.562286 657.442286
+Q 492.562286 659.142171 487.131429 659.142171
+L 88.868571 659.142171
+Q 83.437714 659.142171 83.437714 657.442286
+L 83.437714 600.779429
+Q 83.437714 599.079543 88.868571 599.079543
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 88.868571 712.405257
+L 487.131429 712.405257
+Q 492.562286 712.405257 492.562286 714.105143
+L 492.562286 770.768
+Q 492.562286 772.467886 487.131429 772.467886
+L 88.868571 772.467886
+Q 83.437714 772.467886 83.437714 770.768
+L 83.437714 714.105143
+Q 83.437714 712.405257 88.868571 712.405257
+z
+" clip-path="url(#p9f8a3de525)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_13">
+     <path d="M 226.088125 237.862107
+L 349.911875 237.862107
+L 349.911875 227.079607
+L 226.088125 227.079607
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="288" y="234.678357" transform="rotate(-0 288 234.678357)">Exact run output + lease path</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_14">
+     <path d="M 229.3975 355.666946
+L 346.6025 355.666946
+L 346.6025 335.926196
+L 229.3975 335.926196
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(230.9175 343.524946)">POST /api/face-eye/features;</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(255.320625 352.483196)">/api/stream/face</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_15">
+     <path d="M 235.47625 464.513536
+L 340.52375 464.513536
+L 340.52375 453.731036
+L 235.47625 453.731036
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="288" y="461.329786" transform="rotate(-0 288 461.329786)">GET latest JSON and JPEG</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_16">
+     <path d="M 235.486875 582.318375
+L 340.513125 582.318375
+L 340.513125 562.577625
+L 235.486875 562.577625
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(237.006875 570.176375)">GET session-config; POST</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(237.273125 579.134625)">features and video/frame</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_17">
+     <path d="M 225.403125 691.164964
+L 350.596875 691.164964
+L 350.596875 680.382464
+L 225.403125 680.382464
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="288" y="687.981214" transform="rotate(-0 288 687.981214)">JWT-protected REST responses</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(210.896094 172.968469)">Guarded launcher / PowerShell</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(257.24375 184.166281)">orchestrator</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="288" y="291.893089" transform="rotate(-0 288 291.893089)">Python CV and logging modules</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="288" y="405.218804" transform="rotate(-0 288 405.218804)">FastAPI local transport adapter</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(199.101562 512.945612)">Node local lease / telemetry / video</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(267.484375 524.143424)">services</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(209.419531 626.271326)">Express routers → controllers →</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(262.483594 637.469138)">Mongoose</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(198.372656 739.59704)">React App → live / patient / history /</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(256.625781 750.794853)">admin views</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #174c3d" x="288" y="41.1715" transform="rotate(-0 288 41.1715)">FACE + EYE  |  Implemented component interfaces</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #45574f" transform="translate(28.8 919.08225)">Lease JSON is a local filesystem interface between the bridge and logger. React receives the API origin through</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #45574f" transform="translate(28.8 929.160281)">Vite configuration. Existing frontend/ is a separate legacy FastAPI static interface.</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #65766f" x="28.8" y="953.2224" transform="rotate(-0 28.8 953.2224)">Source mapping in editable JSON; see final-report evidence index</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9f8a3de525">
+   <rect x="34.56" y="96.48" width="506.88" height="713.952"/>
+  </clipPath>
+ </defs>
+</svg>

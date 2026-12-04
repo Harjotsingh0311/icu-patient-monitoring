@@ -1,0 +1,114 @@
+{
+  "id": "15-cv-flow",
+  "title": "Computer vision processing flow",
+  "nodes": [
+    [
+      "0",
+      "OpenCV capture and MediaPipe Face Mesh",
+      0,
+      0
+    ],
+    [
+      "1",
+      "Largest-face acquisition; IoU patient tracking",
+      0,
+      1
+    ],
+    [
+      "2",
+      "Landmarks \u2192 bilateral EAR and 15 AU proxies",
+      0,
+      2
+    ],
+    [
+      "3",
+      "Pose / motion / asymmetry; L2CS/PyTorch gaze",
+      0,
+      3
+    ],
+    [
+      "4",
+      "PERCLOS / gaze dynamics / baseline / buffers",
+      0,
+      4
+    ],
+    [
+      "5",
+      "Weighted indices and behavior precedence",
+      0,
+      5
+    ],
+    [
+      "6",
+      "Confidence and sustained episode detection",
+      0,
+      6
+    ],
+    [
+      "7",
+      "CSV / JSONL logging and local feature POST",
+      0,
+      7
+    ],
+    [
+      "8",
+      "Overlay rendering and asynchronous JPEG preview",
+      0,
+      8
+    ]
+  ],
+  "edges": [
+    [
+      "0",
+      "1",
+      "Candidate faces"
+    ],
+    [
+      "1",
+      "2",
+      "Selected landmarks"
+    ],
+    [
+      "2",
+      "3",
+      "Geometric features"
+    ],
+    [
+      "3",
+      "4",
+      "Per-frame estimates"
+    ],
+    [
+      "4",
+      "5",
+      "Temporal inputs"
+    ],
+    [
+      "5",
+      "6",
+      "Indices + states"
+    ],
+    [
+      "6",
+      "7",
+      "Research observations"
+    ],
+    [
+      "7",
+      "8",
+      "Rendered frame"
+    ]
+  ],
+  "sources": [
+    "main.py",
+    "action_units/au_estimator.py",
+    "eye/gaze_estimator.py",
+    "eye/gaze_tracker.py",
+    "clinical_metrics/indices.py",
+    "episodes/episode_detector.py",
+    "logging_system/distress_logger.py",
+    "backend_sender.py"
+  ],
+  "note": "No tracked face skips the feature path. No face-to-person biometric identification. Fixed frame-count windows assume 30 FPS; respiratory and distress indices are visual heuristics. See audit/Algorithms.md for formulas.",
+  "kind": "flow"
+}

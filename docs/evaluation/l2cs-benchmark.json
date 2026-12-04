@@ -1,0 +1,42 @@
+{
+  "experiment": "EXP-01 synthetic L2CS CPU inference component",
+  "captured_at_utc": "2026-12-04T04:09:19.299028+00:00",
+  "git_commit": "766d6df34deda578924f14d8954db0afa990286a",
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "runtime_packages": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "l2cs": "0.0.1"
+  },
+  "model_artifacts": [
+    {
+      "path": "models/L2CSNet_gaze360.pkl",
+      "size_bytes": 95849977,
+      "sha256": "8a7f3480d868dd48261e1d59f915b0ef0bb33ea12ea00938fb2168f212080665"
+    }
+  ],
+  "provider": "CPU, as configured by eye/gaze_estimator.py (L2CS/PyTorch)",
+  "input": "Synthetic constant-zero uint8 image, 640x480x3. No patient frame or output value saved.",
+  "initialization_seconds": 0.6791468000010354,
+  "warmup_calls": 30,
+  "timed_calls": 300,
+  "total_timed_seconds": 71.10711769999993,
+  "serial_calls_per_second": 4.218986927099146,
+  "latency_ms": {
+    "mean": 237.02372566666668,
+    "stdev_sample": 128.69938494227745,
+    "min": 95.2794,
+    "p50": 197.42020000000002,
+    "p95": 424.6420150000001,
+    "p99": 533.4196929999998,
+    "max": 612.4518
+  },
+  "memory_after_timing": {
+    "working_set_bytes": 767418368,
+    "private_bytes": 2371899392,
+    "peak_working_set_bytes": 774680576
+  },
+  "scope": "GazeEstimator.estimate including local image preprocessing and L2CS/PyTorch CPU inference. Excludes face detection, facial metrics, logging, network and dashboard."
+}

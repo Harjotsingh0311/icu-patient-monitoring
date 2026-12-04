@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="993.6pt" height="691.2pt" viewBox="0 0 993.6 691.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:34:13.841485</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 691.2
+L 993.6 691.2
+L 993.6 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 347.067133 152.544094
+Q 496.801962 164.365323 645.199313 152.649378
+" clip-path="url(#p9d8344746f)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 639.810811 150.466709
+L 645.199313 152.649378
+L 640.220077 155.650578
+z
+" clip-path="url(#p9d8344746f)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 241.539683 182.726605
+Q 365.872678 221.99316 493.494156 241.104672
+" clip-path="url(#p9d8344746f)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 488.73656 237.763223
+L 493.494156 241.104672
+L 487.96644 242.905879
+z
+" clip-path="url(#p9d8344746f)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 751.988984 182.418167
+Q 623.040643 201.728305 499.986987 240.590746
+" clip-path="url(#p9d8344746f)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 505.728582 241.504034
+L 499.986987 240.590746
+L 504.162574 236.545443
+z
+" clip-path="url(#p9d8344746f)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 494.821925 301.368865
+Q 365.873585 320.679002 242.819929 359.541444
+" clip-path="url(#p9d8344746f)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 248.561523 360.454732
+L 242.819929 359.541444
+L 246.995516 355.496141
+z
+" clip-path="url(#p9d8344746f)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 496.8 303.074946
+Q 496.8 390.287337 496.8 476.158087
+" clip-path="url(#p9d8344746f)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 499.4 470.958087
+L 496.8 476.158087
+L 494.2 470.958087
+z
+" clip-path="url(#p9d8344746f)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 498.706742 301.677303
+Q 623.039737 340.943858 750.661215 360.05537
+" clip-path="url(#p9d8344746f)" style="fill: none; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 745.903619 356.713921
+L 750.661215 360.05537
+L 745.133498 361.856577
+z
+" clip-path="url(#p9d8344746f)" style="fill: #4e6d63; stroke: #4e6d63; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 134.194447 120.863553
+L 345.071435 120.863553
+Q 348.928941 120.863553 348.928941 122.647814
+L 348.928941 182.123163
+Q 348.928941 183.907423 345.071435 183.907423
+L 134.194447 183.907423
+Q 130.336941 183.907423 130.336941 182.123163
+L 130.336941 122.647814
+Q 130.336941 120.863553 134.194447 120.863553
+z
+" clip-path="url(#p9d8344746f)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 648.528565 120.863553
+L 859.405553 120.863553
+Q 863.263059 120.863553 863.263059 122.647814
+L 863.263059 182.123163
+Q 863.263059 183.907423 859.405553 183.907423
+L 648.528565 183.907423
+Q 644.671059 183.907423 644.671059 182.123163
+L 644.671059 122.647814
+Q 644.671059 120.863553 648.528565 120.863553
+z
+" clip-path="url(#p9d8344746f)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 391.361506 239.814251
+L 602.238494 239.814251
+Q 606.096 239.814251 606.096 241.598512
+L 606.096 301.07386
+Q 606.096 302.858121 602.238494 302.858121
+L 391.361506 302.858121
+Q 387.504 302.858121 387.504 301.07386
+L 387.504 241.598512
+Q 387.504 239.814251 391.361506 239.814251
+z
+" clip-path="url(#p9d8344746f)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 134.194447 358.764949
+L 345.071435 358.764949
+Q 348.928941 358.764949 348.928941 360.549209
+L 348.928941 420.024558
+Q 348.928941 421.808819 345.071435 421.808819
+L 134.194447 421.808819
+Q 130.336941 421.808819 130.336941 420.024558
+L 130.336941 360.549209
+Q 130.336941 358.764949 134.194447 358.764949
+z
+" clip-path="url(#p9d8344746f)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 391.361506 477.715647
+L 602.238494 477.715647
+Q 606.096 477.715647 606.096 479.499907
+L 606.096 538.975256
+Q 606.096 540.759516 602.238494 540.759516
+L 391.361506 540.759516
+Q 387.504 540.759516 387.504 538.975256
+L 387.504 479.499907
+Q 387.504 477.715647 391.361506 477.715647
+z
+" clip-path="url(#p9d8344746f)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 648.528565 358.764949
+L 859.405553 358.764949
+Q 863.263059 358.764949 863.263059 360.549209
+L 863.263059 420.024558
+Q 863.263059 421.808819 859.405553 421.808819
+L 648.528565 421.808819
+Q 644.671059 421.808819 644.671059 420.024558
+L 644.671059 360.549209
+Q 644.671059 358.764949 648.528565 358.764949
+z
+" clip-path="url(#p9d8344746f)" style="fill: #edf5f1; stroke: #16634f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_14">
+     <path d="M 449.944375 162.255863
+L 543.655625 162.255863
+L 543.655625 142.515113
+L 449.944375 142.515113
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(451.464375 150.113863)">Assignments: user 0..*</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(480.481875 159.072113)">patients</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_15">
+     <path d="M 306.318346 221.731212
+L 430.114596 221.731212
+L 430.114596 201.990462
+L 306.318346 201.990462
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(307.838346 209.589212)">startedBy / endedBy: user 0..*</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #354e45" transform="translate(351.326471 218.547462)">sessions</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_16">
+     <path d="M 576.981654 217.252087
+L 673.785404 217.252087
+L 673.785404 206.469587
+L 576.981654 206.469587
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="625.383529" y="214.068337" transform="rotate(-0 625.383529 214.068337)">Patient 1 : 0..* sessions</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_17">
+     <path d="M 336.640846 336.202785
+L 399.792096 336.202785
+L 399.792096 325.420285
+L 336.640846 325.420285
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="368.216471" y="333.019035" transform="rotate(-0 368.216471 333.019035)">Session 1 : 0..*</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_18">
+     <path d="M 464.679375 395.678134
+L 528.920625 395.678134
+L 528.920625 384.895634
+L 464.679375 384.895634
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="496.8" y="392.494384" transform="rotate(-0 496.8 392.494384)">Session 1 : 0..1</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_19">
+     <path d="M 593.807904 336.202785
+L 656.959154 336.202785
+L 656.959154 325.420285
+L 593.807904 325.420285
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e45" x="625.383529" y="333.019035" transform="rotate(-0 625.383529 333.019035)">Session 1 : 0..*</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(226.122785 149.406895)">users</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(161.582941 160.604707)">_id; role; status; passwordHash</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(733.569403 138.209082)">patients</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(717.751434 149.406895)">_id; patientRef</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(708.643621 160.882832)">assignedDoctorId;</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(705.909246 172.080645)">assignedNurseIds[]</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(445.892969 257.020717)">monitoring_sessions</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(433.21875 268.496655)">_id; patientId; cvSourceId</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(447.690625 279.972592)">startedAt; endedAt;</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(462.989062 291.170405)">lastPayloadAt</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(189.461066 381.709384)">face_eye_snapshots</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(163.391535 393.185321)">sessionId; patientId; sequence</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(188.872004 404.383134)">capturedAt; payload</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(464.975 500.660081)">latest_states</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(426.708594 512.136019)">sessionId UNIQUE; patientId</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(419.873437 523.333831)">snapshot; snapshotReceivedAt</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(707.326434 381.709384)">monitoring_events</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(676.096746 393.185321)">sessionId; patientId; eventType</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(677.327215 404.383134)">startedAt; endedAt; peakValue</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #174c3d" x="496.8" y="32.9635" transform="rotate(-0 496.8 32.9635)">FACE + EYE  |  MongoDB logical data model</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #45574f" transform="translate(49.68 654.807937)">ObjectId references are application-enforced. Patient and source each have at most one open session. Child records also reference patientId. latest_states optionally references its stored</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #45574f" transform="translate(49.68 665.136281)">snapshot. No video collection or declared telemetry TTL. Physical Atlas indexes were not inspected.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #65766f" x="49.68" y="682.9056" transform="rotate(-0 49.68 682.9056)">Source mapping in editable JSON; see final-report evidence index</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9d8344746f">
+   <rect x="59.616" y="69.12" width="874.368" height="511.488"/>
+  </clipPath>
+ </defs>
+</svg>

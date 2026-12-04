@@ -1,0 +1,133 @@
+{
+  "id": "13-activity",
+  "title": "Monitoring workflow activity",
+  "nodes": [
+    [
+      "start",
+      "Start guarded local services",
+      0,
+      0
+    ],
+    [
+      "login",
+      "Sign in and select patient",
+      0,
+      1
+    ],
+    [
+      "session",
+      "Start assigned session",
+      0,
+      2
+    ],
+    [
+      "lease",
+      "Valid active lease?",
+      0,
+      3
+    ],
+    [
+      "idle",
+      "Wait / renew lease",
+      2,
+      3
+    ],
+    [
+      "sample",
+      "Fresh matching sample?",
+      0,
+      4
+    ],
+    [
+      "discard",
+      "Discard invalid sample",
+      2,
+      4
+    ],
+    [
+      "show",
+      "Persist and display accepted data",
+      0,
+      5
+    ],
+    [
+      "end",
+      "End requested?",
+      0,
+      6
+    ],
+    [
+      "close",
+      "Confirm closure; bridge pauses",
+      0,
+      7
+    ],
+    [
+      "continue",
+      "Python continues until operator stop",
+      0,
+      8
+    ]
+  ],
+  "edges": [
+    [
+      "start",
+      "login",
+      "Ready"
+    ],
+    [
+      "login",
+      "session",
+      "Authorized"
+    ],
+    [
+      "session",
+      "lease",
+      "Open session"
+    ],
+    [
+      "lease",
+      "idle",
+      "No"
+    ],
+    [
+      "lease",
+      "sample",
+      "Yes"
+    ],
+    [
+      "sample",
+      "discard",
+      "No"
+    ],
+    [
+      "sample",
+      "show",
+      "Yes"
+    ],
+    [
+      "show",
+      "end",
+      "Next observation"
+    ],
+    [
+      "end",
+      "close",
+      "Yes"
+    ],
+    [
+      "close",
+      "continue",
+      "Local logging remains active"
+    ]
+  ],
+  "sources": [
+    "start-face-eye.ps1",
+    "web-frontend/src/App.jsx",
+    "web-backend/src/services/localSessionConfigSync.js",
+    "web-backend/src/services/localFastApiForwarder.js",
+    "stop-face-eye.ps1"
+  ],
+  "note": "Decision nodes end with ?. Waiting and discarded samples return to lease validation on the next poll. If no end is requested, monitoring repeats. Failed start/end shows an error and allows retry. Idle infrastructure can be healthy.",
+  "kind": "flow"
+}

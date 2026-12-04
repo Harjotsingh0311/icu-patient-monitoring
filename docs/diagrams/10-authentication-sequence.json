@@ -1,0 +1,75 @@
+{
+  "id": "10-authentication-sequence",
+  "title": "Authentication sequence",
+  "actors": [
+    "Browser",
+    "Express",
+    "Auth service",
+    "MongoDB"
+  ],
+  "steps": [
+    [
+      0,
+      1,
+      "POST /api/v1/auth/login \u2014 credentials"
+    ],
+    [
+      1,
+      1,
+      "Rate limit and schema validation"
+    ],
+    [
+      1,
+      3,
+      "Find user; include passwordHash"
+    ],
+    [
+      3,
+      1,
+      "User record"
+    ],
+    [
+      1,
+      2,
+      "Verify bcrypt; check active account"
+    ],
+    [
+      2,
+      1,
+      "Signed JWT, 15-minute expiry"
+    ],
+    [
+      1,
+      0,
+      "Public user + bearer access token"
+    ],
+    [
+      0,
+      1,
+      "Protected request with bearer JWT"
+    ],
+    [
+      1,
+      3,
+      "Load current user / tokenVersion"
+    ],
+    [
+      1,
+      1,
+      "Verify role and patient assignment"
+    ],
+    [
+      1,
+      0,
+      "Authorized data, or 401 / 403"
+    ]
+  ],
+  "sources": [
+    "web-backend/src/controllers/auth.controller.js",
+    "web-backend/src/services/auth.service.js",
+    "web-backend/src/middleware/authenticate.js",
+    "web-frontend/src/App.jsx"
+  ],
+  "note": "Credentials and tokens are omitted from the diagram. JWT is held in browser page memory. Invalid credentials produce a generic error.",
+  "kind": "sequence"
+}

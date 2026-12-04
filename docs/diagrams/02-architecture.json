@@ -1,0 +1,84 @@
+{
+  "id": "02-architecture",
+  "title": "High-level system architecture",
+  "nodes": [
+    [
+      "cv",
+      "Local camera + Python CV\nOpenCV / MediaPipe / L2CS",
+      0,
+      0
+    ],
+    [
+      "fast",
+      "Loopback FastAPI\nLatest feature JSON + JPEG",
+      1,
+      0
+    ],
+    [
+      "bridge",
+      "Local Node bridge\nLease + forwarding",
+      2,
+      0
+    ],
+    [
+      "api",
+      "Render Express API\nJWT / CV token / access checks",
+      3,
+      0
+    ],
+    [
+      "db",
+      "MongoDB Atlas\nPersistent records",
+      3,
+      1
+    ],
+    [
+      "ui",
+      "React dashboard on Vercel\nBrowser polls live state + JPEG",
+      1,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      "cv",
+      "fast",
+      "Feature JSON + JPEG"
+    ],
+    [
+      "fast",
+      "bridge",
+      "Local GET polling"
+    ],
+    [
+      "bridge",
+      "api",
+      "Outbound HTTPS uploads"
+    ],
+    [
+      "api",
+      "db",
+      "Mongoose persistence"
+    ],
+    [
+      "ui",
+      "api",
+      "Authenticated HTTPS reads"
+    ],
+    [
+      "api",
+      "ui",
+      "Metrics, history, JPEG"
+    ]
+  ],
+  "sources": [
+    "main.py",
+    "backend/main.py",
+    "web-backend/src/scripts/runLocalBridge.js",
+    "web-backend/src/app.js",
+    "web-backend/src/db.js",
+    "web-frontend/src/App.jsx"
+  ],
+  "note": "Python also writes local CSV/JSONL. JPEG is kept in Express memory; feature history and latest state are stored in Atlas. The bridge polls Express separately for the source lease.",
+  "kind": "flow"
+}

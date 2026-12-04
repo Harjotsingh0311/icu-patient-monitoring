@@ -1,0 +1,522 @@
+[
+  {
+    "id": "TC-001",
+    "name": "passwords use bcrypt cost 12 and verify without storing plaintext",
+    "status": "pass",
+    "duration_ms": 848.5566,
+    "output": "tests/backend.stdout.txt:7",
+    "reason": ""
+  },
+  {
+    "id": "TC-002",
+    "name": "login validation normalizes email and rejects unexpected fields",
+    "status": "pass",
+    "duration_ms": 1.7379,
+    "output": "tests/backend.stdout.txt:13",
+    "reason": ""
+  },
+  {
+    "id": "TC-003",
+    "name": "user creation validation requires a strong password and supported role",
+    "status": "pass",
+    "duration_ms": 0.5921,
+    "output": "tests/backend.stdout.txt:19",
+    "reason": ""
+  },
+  {
+    "id": "TC-004",
+    "name": "JWT identifies user and role, expires in 15 minutes, and verifies signature",
+    "status": "pass",
+    "duration_ms": 8.3772,
+    "output": "tests/backend.stdout.txt:25",
+    "reason": ""
+  },
+  {
+    "id": "TC-005",
+    "name": "login controller rejects invalid input before any database query",
+    "status": "pass",
+    "duration_ms": 1.4018,
+    "output": "tests/backend.stdout.txt:31",
+    "reason": ""
+  },
+  {
+    "id": "TC-006",
+    "name": "authentication middleware rejects a missing bearer token",
+    "status": "pass",
+    "duration_ms": 0.56,
+    "output": "tests/backend.stdout.txt:37",
+    "reason": ""
+  },
+  {
+    "id": "TC-007",
+    "name": "role middleware rejects non-admin user creation and permits admin role",
+    "status": "pass",
+    "duration_ms": 0.3636,
+    "output": "tests/backend.stdout.txt:43",
+    "reason": ""
+  },
+  {
+    "id": "TC-008",
+    "name": "JWT helpers reject missing or short secrets",
+    "status": "pass",
+    "duration_ms": 0.4474,
+    "output": "tests/backend.stdout.txt:49",
+    "reason": ""
+  },
+  {
+    "id": "TC-009",
+    "name": "lease sync reports idle, active, ended and expired states without exposing identity",
+    "status": "pass",
+    "duration_ms": 46.6424,
+    "output": "tests/backend.stdout.txt:55",
+    "reason": ""
+  },
+  {
+    "id": "TC-010",
+    "name": "telemetry uploads only fresh matching samples under the current lease",
+    "status": "pass",
+    "duration_ms": 14.1058,
+    "output": "tests/backend.stdout.txt:61",
+    "reason": ""
+  },
+  {
+    "id": "TC-011",
+    "name": "stale and future telemetry are rejected locally and state logs do not repeat",
+    "status": "pass",
+    "duration_ms": 2.3175,
+    "output": "tests/backend.stdout.txt:67",
+    "reason": ""
+  },
+  {
+    "id": "TC-012",
+    "name": "video waits for a changed frame after activation and stops on expiry",
+    "status": "pass",
+    "duration_ms": 2.682,
+    "output": "tests/backend.stdout.txt:73",
+    "reason": ""
+  },
+  {
+    "id": "TC-013",
+    "name": "unexpected 409 reports only a sanitized code and explanation",
+    "status": "pass",
+    "duration_ms": 1.6286,
+    "output": "tests/backend.stdout.txt:79",
+    "reason": ""
+  },
+  {
+    "id": "TC-014",
+    "name": "video conflict logging excludes response details and a new session waits for a new frame",
+    "status": "pass",
+    "duration_ms": 5.0179,
+    "output": "tests/backend.stdout.txt:85",
+    "reason": ""
+  },
+  {
+    "id": "TC-015",
+    "name": "a failed lease-file write leaves the bridge inactive",
+    "status": "pass",
+    "duration_ms": 1.855,
+    "output": "tests/backend.stdout.txt:91",
+    "reason": ""
+  },
+  {
+    "id": "TC-016",
+    "name": "a queued sample is discarded when the session changes during an API outage",
+    "status": "pass",
+    "duration_ms": 9.3771,
+    "output": "tests/backend.stdout.txt:97",
+    "reason": ""
+  },
+  {
+    "id": "TC-017",
+    "name": "cross-origin video metadata is exposed only to configured origins",
+    "status": "pass",
+    "duration_ms": 47.7754,
+    "output": "tests/backend.stdout.txt:103",
+    "reason": ""
+  },
+  {
+    "id": "TC-018",
+    "name": "video controller response supplies the timestamp header used by React",
+    "status": "pass",
+    "duration_ms": 1.2248,
+    "output": "tests/backend.stdout.txt:109",
+    "reason": ""
+  },
+  {
+    "id": "TC-019",
+    "name": "closure between telemetry lookup and persistence rejects writes",
+    "status": "pass",
+    "duration_ms": 4.3364,
+    "output": "tests/backend.stdout.txt:115",
+    "reason": ""
+  },
+  {
+    "id": "TC-020",
+    "name": "history query defaults to a bounded page and accepts ISO date filters",
+    "status": "pass",
+    "duration_ms": 5.4338,
+    "output": "tests/backend.stdout.txt:121",
+    "reason": ""
+  },
+  {
+    "id": "TC-021",
+    "name": "history query caps page size and rejects NoSQL-shaped, unknown, and lexically invalid cursors",
+    "status": "pass",
+    "duration_ms": 1.2488,
+    "output": "tests/backend.stdout.txt:127",
+    "reason": ""
+  },
+  {
+    "id": "TC-022",
+    "name": "history date filters require valid ISO date-times and a non-reversed range",
+    "status": "pass",
+    "duration_ms": 1.4629,
+    "output": "tests/backend.stdout.txt:133",
+    "reason": ""
+  },
+  {
+    "id": "TC-023",
+    "name": "sidecar upgrades the legacy local payload to validated idempotent wire metadata",
+    "status": "pass",
+    "duration_ms": 9.1772,
+    "output": "tests/backend.stdout.txt:139",
+    "reason": ""
+  },
+  {
+    "id": "TC-024",
+    "name": "sidecar rejects incomplete source data and does not invent missing fields",
+    "status": "pass",
+    "duration_ms": 0.715,
+    "output": "tests/backend.stdout.txt:145",
+    "reason": ""
+  },
+  {
+    "id": "TC-025",
+    "name": "sidecar refuses stale local FastAPI state instead of refreshing it as live",
+    "status": "pass",
+    "duration_ms": 53.3242,
+    "output": "tests/backend.stdout.txt:151",
+    "reason": ""
+  },
+  {
+    "id": "TC-026",
+    "name": "event transition policy detects only changes in actual boolean episode flags",
+    "status": "pass",
+    "duration_ms": 0.4216,
+    "output": "tests/backend.stdout.txt:157",
+    "reason": ""
+  },
+  {
+    "id": "TC-027",
+    "name": "poll deduplicates identical source state and forwards the latest ordinary sample at the configured rate",
+    "status": "pass",
+    "duration_ms": 6.6693,
+    "output": "tests/backend.stdout.txt:163",
+    "reason": ""
+  },
+  {
+    "id": "TC-028",
+    "name": "episode transitions bypass the ordinary sample interval",
+    "status": "pass",
+    "duration_ms": 2.42,
+    "output": "tests/backend.stdout.txt:169",
+    "reason": ""
+  },
+  {
+    "id": "TC-029",
+    "name": "an unsent sample is discarded if it becomes stale during a transient API outage",
+    "status": "pass",
+    "duration_ms": 1.5882,
+    "output": "tests/backend.stdout.txt:175",
+    "reason": ""
+  },
+  {
+    "id": "TC-030",
+    "name": "sidecar permits only loopback FastAPI sources and HTTPS or loopback API targets",
+    "status": "pass",
+    "duration_ms": 0.8272,
+    "output": "tests/backend.stdout.txt:181",
+    "reason": ""
+  },
+  {
+    "id": "TC-031",
+    "name": "User accepts documented roles and normalizes email",
+    "status": "pass",
+    "duration_ms": 11.4041,
+    "output": "tests/backend.stdout.txt:187",
+    "reason": ""
+  },
+  {
+    "id": "TC-032",
+    "name": "User rejects unsupported roles",
+    "status": "pass",
+    "duration_ms": 2.3005,
+    "output": "tests/backend.stdout.txt:193",
+    "reason": ""
+  },
+  {
+    "id": "TC-033",
+    "name": "Patient requires minimal fields and strips unsupported personal data",
+    "status": "pass",
+    "duration_ms": 6.2285,
+    "output": "tests/backend.stdout.txt:199",
+    "reason": ""
+  },
+  {
+    "id": "TC-034",
+    "name": "Patient rejects non-integer age",
+    "status": "pass",
+    "duration_ms": 1.3104,
+    "output": "tests/backend.stdout.txt:205",
+    "reason": ""
+  },
+  {
+    "id": "TC-035",
+    "name": "MonitoringSession defaults to an open active session",
+    "status": "pass",
+    "duration_ms": 1.412,
+    "output": "tests/backend.stdout.txt:211",
+    "reason": ""
+  },
+  {
+    "id": "TC-036",
+    "name": "Telemetry keeps missing gaze values absent and accepts explicit null",
+    "status": "pass",
+    "duration_ms": 4.9243,
+    "output": "tests/backend.stdout.txt:217",
+    "reason": ""
+  },
+  {
+    "id": "TC-037",
+    "name": "Telemetry rejects out-of-range scores and negative saccade counts",
+    "status": "pass",
+    "duration_ms": 2.6936,
+    "output": "tests/backend.stdout.txt:223",
+    "reason": ""
+  },
+  {
+    "id": "TC-038",
+    "name": "MonitoringEvent accepts only pipeline episode types",
+    "status": "pass",
+    "duration_ms": 2.0379,
+    "output": "tests/backend.stdout.txt:229",
+    "reason": ""
+  },
+  {
+    "id": "TC-039",
+    "name": "LatestState stores actual session presence and declares one latest state per session",
+    "status": "pass",
+    "duration_ms": 1.2501,
+    "output": "tests/backend.stdout.txt:235",
+    "reason": ""
+  },
+  {
+    "id": "TC-040",
+    "name": "Required indexes are declared without a telemetry TTL retention policy",
+    "status": "pass",
+    "duration_ms": 0.9488,
+    "output": "tests/backend.stdout.txt:241",
+    "reason": ""
+  },
+  {
+    "id": "TC-041",
+    "name": "proxy trust stays disabled locally and only enables a validated hop count",
+    "status": "pass",
+    "duration_ms": 4265.8243,
+    "output": "tests/backend.stdout.txt:247",
+    "reason": ""
+  },
+  {
+    "id": "TC-042",
+    "name": "isolated Atlas path persists forwarded telemetry and serves authenticated live metrics",
+    "status": "skip",
+    "duration_ms": 0.8964,
+    "output": "tests/backend.stdout.txt:253",
+    "reason": "Opt-in test disabled with FACE_EYE_RUN_INTEGRATION=0; no designated isolated Atlas database used."
+  },
+  {
+    "id": "TC-043",
+    "name": "Python-style feature reaches live snapshot through real HTTP lease sync and forwarding",
+    "status": "pass",
+    "duration_ms": 150.2307,
+    "output": "tests/backend.stdout.txt:259",
+    "reason": ""
+  },
+  {
+    "id": "TC-044",
+    "name": "feature schema accepts actual pipeline fields and keeps unavailable gaze values nullable",
+    "status": "pass",
+    "duration_ms": 11.0926,
+    "output": "tests/backend.stdout.txt:265",
+    "reason": ""
+  },
+  {
+    "id": "TC-045",
+    "name": "feature schema preserves available gaze dynamics and face-confidence values",
+    "status": "pass",
+    "duration_ms": 1.0086,
+    "output": "tests/backend.stdout.txt:271",
+    "reason": ""
+  },
+  {
+    "id": "TC-046",
+    "name": "feature schema rejects invalid clinical-score ranges and unsupported behavior values",
+    "status": "pass",
+    "duration_ms": 1.0202,
+    "output": "tests/backend.stdout.txt:277",
+    "reason": ""
+  },
+  {
+    "id": "TC-047",
+    "name": "feature version policy requires idempotency metadata after legacy schema 1.0",
+    "status": "pass",
+    "duration_ms": 0.3717,
+    "output": "tests/backend.stdout.txt:283",
+    "reason": ""
+  },
+  {
+    "id": "TC-048",
+    "name": "CV service tokens compare only when both configured and identical",
+    "status": "pass",
+    "duration_ms": 0.3454,
+    "output": "tests/backend.stdout.txt:289",
+    "reason": ""
+  },
+  {
+    "id": "TC-049",
+    "name": "history sampling stores the first sample and every event transition, bounded between samples",
+    "status": "pass",
+    "duration_ms": 0.2642,
+    "output": "tests/backend.stdout.txt:295",
+    "reason": ""
+  },
+  {
+    "id": "TC-050",
+    "name": "session activity is derived from actual feature payload age and preserves ended state",
+    "status": "pass",
+    "duration_ms": 0.1994,
+    "output": "tests/backend.stdout.txt:301",
+    "reason": ""
+  },
+  {
+    "id": "TC-051",
+    "name": "snapshot freshness is independent of session activity and missing snapshots are stale",
+    "status": "pass",
+    "duration_ms": 1.3057,
+    "output": "tests/backend.stdout.txt:307",
+    "reason": ""
+  },
+  {
+    "id": "TC-052",
+    "name": "event mapping corresponds only to the five pipeline episode flags",
+    "status": "pass",
+    "duration_ms": 0.4577,
+    "output": "tests/backend.stdout.txt:313",
+    "reason": ""
+  },
+  {
+    "id": "TC-053",
+    "name": "video forwarder ignores non-JPEG and malformed frame bodies",
+    "status": "pass",
+    "duration_ms": 3.188,
+    "output": "tests/backend.stdout.txt:319",
+    "reason": ""
+  },
+  {
+    "id": "TC-054",
+    "name": "video forwarder authenticates JPEG posts and suppresses unchanged frames",
+    "status": "pass",
+    "duration_ms": 3.2405,
+    "output": "tests/backend.stdout.txt:325",
+    "reason": ""
+  },
+  {
+    "id": "TC-055",
+    "name": "video forwarder retries a 503 after backoff and catches frame-body read failures",
+    "status": "pass",
+    "duration_ms": 3.4387,
+    "output": "tests/backend.stdout.txt:331",
+    "reason": ""
+  },
+  {
+    "id": "TC-056",
+    "name": "patient creation accepts the minimum record and rejects unsupported identity fields",
+    "status": "pass",
+    "duration_ms": 5.878,
+    "output": "tests/backend.stdout.txt:337",
+    "reason": ""
+  },
+  {
+    "id": "TC-057",
+    "name": "patient update requires at least one allowed field",
+    "status": "pass",
+    "duration_ms": 1.7226,
+    "output": "tests/backend.stdout.txt:343",
+    "reason": ""
+  },
+  {
+    "id": "TC-058",
+    "name": "patient list validation rejects NoSQL operator-shaped input and invalid page sizes",
+    "status": "pass",
+    "duration_ms": 0.7331,
+    "output": "tests/backend.stdout.txt:349",
+    "reason": ""
+  },
+  {
+    "id": "TC-059",
+    "name": "session start defaults legacy schema version and rejects extra fields",
+    "status": "pass",
+    "duration_ms": 0.5522,
+    "output": "tests/backend.stdout.txt:355",
+    "reason": ""
+  },
+  {
+    "id": "TC-060",
+    "name": "session closure accepts only an ended status",
+    "status": "pass",
+    "duration_ms": 0.3284,
+    "output": "tests/backend.stdout.txt:361",
+    "reason": ""
+  },
+  {
+    "id": "TC-061",
+    "name": "patient permissions are scoped to assignments and nurses remain read-only",
+    "status": "pass",
+    "duration_ms": 0.2379,
+    "output": "tests/backend.stdout.txt:367",
+    "reason": ""
+  },
+  {
+    "id": "TC-062",
+    "name": "test_start_preserved_pipeline.PreservationTests.test_launcher_emits_exact_lease_path_to_requested_machine_file",
+    "status": "pass",
+    "duration_ms": 63.355199999932665,
+    "output": "tests/launcher-results.json",
+    "reason": ""
+  },
+  {
+    "id": "TC-063",
+    "name": "test_start_preserved_pipeline.PreservationTests.test_launcher_uses_a_new_output_directory_and_never_touches_originals",
+    "status": "pass",
+    "duration_ms": 45.412799998302944,
+    "output": "tests/launcher-results.json",
+    "reason": ""
+  },
+  {
+    "id": "TC-064",
+    "name": "test_start_preserved_pipeline.PreservationTests.test_missing_peer_log_aborts_without_backup",
+    "status": "pass",
+    "duration_ms": 8.445400002528913,
+    "output": "tests/launcher-results.json",
+    "reason": ""
+  },
+  {
+    "id": "TC-065",
+    "name": "test_start_preserved_pipeline.PreservationTests.test_two_runs_create_unique_verified_backups_without_changing_sources",
+    "status": "pass",
+    "duration_ms": 54.153900004166644,
+    "output": "tests/launcher-results.json",
+    "reason": ""
+  }
+]

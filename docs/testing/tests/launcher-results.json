@@ -1,0 +1,22 @@
+[
+  {
+    "name": "test_start_preserved_pipeline.PreservationTests.test_launcher_emits_exact_lease_path_to_requested_machine_file",
+    "elapsed_seconds": 0.06335519999993267,
+    "status": "pass"
+  },
+  {
+    "name": "test_start_preserved_pipeline.PreservationTests.test_launcher_uses_a_new_output_directory_and_never_touches_originals",
+    "elapsed_seconds": 0.045412799998302944,
+    "status": "pass"
+  },
+  {
+    "name": "test_start_preserved_pipeline.PreservationTests.test_missing_peer_log_aborts_without_backup",
+    "elapsed_seconds": 0.008445400002528913,
+    "status": "pass"
+  },
+  {
+    "name": "test_start_preserved_pipeline.PreservationTests.test_two_runs_create_unique_verified_backups_without_changing_sources",
+    "elapsed_seconds": 0.054153900004166644,
+    "status": "pass"
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "id": "05-dfd-level-1",
+  "title": "DFD Level 1 \u2014 processing and stores",
+  "nodes": [
+    [
+      "cam",
+      "Camera / operator",
+      0,
+      0
+    ],
+    [
+      "cv",
+      "1.0 Capture and compute",
+      0,
+      1
+    ],
+    [
+      "fa",
+      "2.0 Hold local latest values",
+      0,
+      2
+    ],
+    [
+      "br",
+      "3.0 Synchronize lease and relay",
+      0,
+      3
+    ],
+    [
+      "api",
+      "4.0 Authorize and persist",
+      2,
+      3
+    ],
+    [
+      "db",
+      "D2 Atlas records",
+      1,
+      2
+    ],
+    [
+      "ui",
+      "5.0 Present assigned data",
+      2,
+      1
+    ],
+    [
+      "staff",
+      "Authorized staff",
+      2,
+      0
+    ],
+    [
+      "logs",
+      "D1 Local CSV / JSONL",
+      1,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      "cam",
+      "cv",
+      "Frames / control"
+    ],
+    [
+      "cv",
+      "logs",
+      "Research observations"
+    ],
+    [
+      "cv",
+      "fa",
+      "JSON + JPEG"
+    ],
+    [
+      "fa",
+      "br",
+      "Latest sample"
+    ],
+    [
+      "br",
+      "api",
+      "Features / preview"
+    ],
+    [
+      "api",
+      "br",
+      "Lease"
+    ],
+    [
+      "api",
+      "db",
+      "Records"
+    ],
+    [
+      "ui",
+      "staff",
+      "Monitoring views"
+    ],
+    [
+      "staff",
+      "ui",
+      "Authentication / requests"
+    ],
+    [
+      "db",
+      "api",
+      "Stored records"
+    ],
+    [
+      "api",
+      "ui",
+      "Authorized snapshots / history"
+    ]
+  ],
+  "sources": [
+    "main.py",
+    "backend/main.py",
+    "web-backend/src/services/localFastApiForwarder.js",
+    "web-backend/src/controllers/telemetry.controller.js",
+    "web-frontend/src/App.jsx"
+  ],
+  "note": "D1 and D2 preserve history. Local latest state and cloud JPEG cache are volatile. All D2 access is mediated by Express; the browser never connects directly to Atlas.",
+  "kind": "flow"
+}

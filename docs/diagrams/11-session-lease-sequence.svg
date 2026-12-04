@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="953.28pt" viewBox="0 0 792 953.28" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:34:14.727869</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 953.28
+L 792 953.28
+L 792 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 134.64 167.679508
+L 134.64 757.344295
+" clip-path="url(#p1a2bd1fa83)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 308.88 167.679508
+L 308.88 757.344295
+" clip-path="url(#p1a2bd1fa83)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 483.12 167.679508
+L 483.12 757.344295
+" clip-path="url(#p1a2bd1fa83)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 657.36 167.679508
+L 657.36 757.344295
+" clip-path="url(#p1a2bd1fa83)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #a9b9b4"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 109.159531 149.561873
+L 160.120469 149.561873
+Q 165.620469 149.561873 165.620469 144.061873
+L 165.620469 133.415936
+Q 165.620469 127.915936 160.120469 127.915936
+L 109.159531 127.915936
+Q 103.659531 127.915936 103.659531 133.415936
+L 103.659531 144.061873
+Q 103.659531 149.561873 109.159531 149.561873
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="134.64" y="141.774217" transform="rotate(-0 134.64 141.774217)">Browser</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 263.054688 149.561873
+L 354.705312 149.561873
+Q 360.205312 149.561873 360.205312 144.061873
+L 360.205312 133.415936
+Q 360.205312 127.915936 354.705312 127.915936
+L 263.054688 127.915936
+Q 257.554688 127.915936 257.554688 133.415936
+L 257.554688 144.061873
+Q 257.554688 149.561873 263.054688 149.561873
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="308.88" y="141.774217" transform="rotate(-0 308.88 141.774217)">Express / Atlas</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 444.925937 149.604842
+L 521.314062 149.604842
+Q 526.814062 149.604842 526.814062 144.104842
+L 526.814062 133.372967
+Q 526.814062 127.872967 521.314062 127.872967
+L 444.925937 127.872967
+Q 439.425937 127.872967 439.425937 133.372967
+L 439.425937 144.104842
+Q 439.425937 149.604842 444.925937 149.604842
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="483.12" y="141.731248" transform="rotate(-0 483.12 141.731248)">Local bridge</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 613.506953 149.604842
+L 701.213047 149.604842
+Q 706.713047 149.604842 706.713047 144.104842
+L 706.713047 133.372967
+Q 706.713047 127.872967 701.213047 127.872967
+L 613.506953 127.872967
+Q 608.006953 127.872967 608.006953 133.372967
+L 608.006953 144.104842
+Q 608.006953 149.604842 613.506953 149.604842
+z
+" style="fill: #e8f2ef; stroke: #16634f; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="657.36" y="141.731248" transform="rotate(-0 657.36 141.731248)">Python logger</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 136.641995 185.767385
+Q 221.760989 185.767385 305.426539 185.767385
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 301.426539 183.767385
+L 305.426539 185.767385
+L 301.426539 187.767385
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_7">
+     <path d="M 136.200195 182.446294
+L 307.319805 182.446294
+L 307.319805 172.179888
+L 136.200195 172.179888
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="179.65856" transform="rotate(-0 221.76 179.65856)">POST patient sessions — chosen source</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_8">
+     <path d="M 252.053516 233.790412
+L 365.706484 233.790412
+L 365.706484 210.095865
+L 252.053516 210.095865
+z
+" style="fill: #ffffff; stroke: #c4d6ce; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(255.028516 219.529537)">Create one open session;</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(259.271211 229.047678)">enforce unique indexes</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 306.878005 258.118892
+Q 221.759011 258.118892 138.093461 258.118892
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 142.093461 260.118892
+L 138.093461 258.118892
+L 142.093461 256.118892
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_10">
+     <path d="M 175.921094 254.797802
+L 267.598906 254.797802
+L 267.598906 244.531396
+L 175.921094 244.531396
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="252.010067" transform="rotate(-0 221.76 252.010067)">Authoritative session</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 481.118005 294.294646
+Q 395.999011 294.294646 312.333461 294.294646
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 316.333461 296.294646
+L 312.333461 294.294646
+L 316.333461 292.294646
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_12">
+     <path d="M 325.74418 290.973556
+L 466.25582 290.973556
+L 466.25582 280.707149
+L 325.74418 280.707149
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="288.185821" transform="rotate(-0 396 288.185821)">Poll GET session-config?sourceId</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 310.881995 330.4704
+Q 396.000989 330.4704 479.666539 330.4704
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 475.666539 328.4704
+L 479.666539 330.4704
+L 475.666539 332.4704
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <g id="patch_14">
+     <path d="M 308.34043 327.14931
+L 483.65957 327.14931
+L 483.65957 316.882903
+L 308.34043 316.882903
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="324.361575" transform="rotate(-0 396 324.361575)">Session identity + original start + expiry</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 485.121995 366.646154
+Q 570.240989 366.646154 653.906539 366.646154
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 649.906539 364.646154
+L 653.906539 366.646154
+L 649.906539 368.646154
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <g id="patch_16">
+     <path d="M 488.46668 363.325063
+L 652.01332 363.325063
+L 652.01332 353.058657
+L 488.46668 353.058657
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="570.24" y="360.537329" transform="rotate(-0 570.24 360.537329)">Atomically write run-specific lease file</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 481.118005 402.821908
+Q 395.999011 402.821908 312.333461 402.821908
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 316.333461 404.821908
+L 312.333461 402.821908
+L 316.333461 400.821908
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <g id="patch_18">
+     <path d="M 342.349727 399.500817
+L 449.650273 399.500817
+L 449.650273 389.234411
+L 342.349727 389.234411
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="396.713083" transform="rotate(-0 396 396.713083)">Renew lease periodically</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 310.881995 438.997662
+Q 396.000989 438.997662 479.666539 438.997662
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 475.666539 436.997662
+L 479.666539 438.997662
+L 475.666539 440.997662
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <g id="patch_20">
+     <path d="M 308.043594 435.676571
+L 483.956406 435.676571
+L 483.956406 425.410165
+L 308.043594 425.410165
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="432.888837" transform="rotate(-0 396 432.888837)">Same start timestamp; advancing expiry</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_21">
+     <path d="M 70.284375 487.020689
+L 198.995625 487.020689
+L 198.995625 463.326142
+L 70.284375 463.326142
+z
+" style="fill: #ffffff; stroke: #c4d6ce; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(73.259375 472.759814)">End clicked; block duplicates</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(103.227187 482.277954)">and older polls</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 136.641995 511.349169
+Q 221.760989 511.349169 305.426539 511.349169
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 301.426539 509.349169
+L 305.426539 511.349169
+L 301.426539 513.349169
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <g id="patch_23">
+     <path d="M 170.006953 508.028079
+L 273.513047 508.028079
+L 273.513047 497.761673
+L 170.006953 497.761673
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="505.240344" transform="rotate(-0 221.76 505.240344)">PATCH session — ended</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_24">
+     <path d="M 241.436484 559.372197
+L 376.323516 559.372197
+L 376.323516 535.67765
+L 241.436484 535.67765
+z
+" style="fill: #ffffff; stroke: #c4d6ce; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(244.411484 545.111322)">Transaction: close session and</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(280.291445 554.629462)">active events</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 306.878005 583.700677
+Q 221.759011 583.700677 138.093461 583.700677
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 142.093461 585.700677
+L 138.093461 583.700677
+L 142.093461 581.700677
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <g id="patch_26">
+     <path d="M 118.383398 580.379586
+L 325.136602 580.379586
+L 325.136602 570.11318
+L 118.383398 570.11318
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="221.76" y="577.591852" transform="rotate(-0 221.76 577.591852)">Stored endedAt; repeated closure is idempotent</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 481.118005 619.876431
+Q 395.999011 619.876431 312.333461 619.876431
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 316.333461 621.876431
+L 312.333461 619.876431
+L 316.333461 617.876431
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <g id="patch_28">
+     <path d="M 363.4875 616.55534
+L 428.5125 616.55534
+L 428.5125 606.288934
+L 363.4875 606.288934
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="613.767606" transform="rotate(-0 396 613.767606)">Next lease poll</text>
+   </g>
+   <g id="patch_29">
+    <path d="M 310.881995 656.052185
+Q 396.000989 656.052185 479.666539 656.052185
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 475.666539 654.052185
+L 479.666539 656.052185
+L 475.666539 658.052185
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <g id="patch_30">
+     <path d="M 365.534141 652.731094
+L 426.465859 652.731094
+L 426.465859 642.464688
+L 365.534141 642.464688
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="649.94336" transform="rotate(-0 396 649.94336)">Inactive lease</text>
+   </g>
+   <g id="patch_31">
+    <path d="M 485.121995 692.227938
+Q 570.240989 692.227938 653.906539 692.227938
+" style="fill: none; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 649.906539 690.227938
+L 653.906539 692.227938
+L 649.906539 694.227938
+z
+" style="fill: #16634f; stroke: #16634f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <g id="patch_32">
+     <path d="M 501.980352 688.906848
+L 638.499648 688.906848
+L 638.499648 678.640442
+L 501.980352 678.640442
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="570.24" y="686.119114" transform="rotate(-0 570.24 686.119114)">Invalidate lease; pause uploads</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_33">
+     <path d="M 587.715781 740.250966
+L 727.004219 740.250966
+L 727.004219 716.556419
+L 587.715781 716.556419
+z
+" style="fill: #ffffff; stroke: #c4d6ce; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(590.690781 725.990091)">Continue CV and local research</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(641.61043 735.508231)">logging</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #174c3d" x="396" y="40.8259" transform="rotate(-0 396 40.8259)">FACE + EYE  |  Monitoring session and lease</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #45574f" x="39.6" y="918.043481" transform="rotate(-0 39.6 918.043481)">Lease expiry also stops forwarding if renewal fails. Late upload races can receive 409. Ending the session does not stop the independent camera process.</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #65766f" x="39.6" y="941.84064" transform="rotate(-0 39.6 941.84064)">Source mapping in editable JSON; see final-report evidence index</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1a2bd1fa83">
+   <rect x="47.52" y="95.328" width="696.96" height="705.4272"/>
+  </clipPath>
+ </defs>
+</svg>
